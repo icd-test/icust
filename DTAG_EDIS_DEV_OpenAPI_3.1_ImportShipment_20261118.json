@@ -1,0 +1,3192 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "EDIS JSON services - CustImportShipmentInterface",
+    "description": "JSON variants of the SOAP services provided by this application. Requests must be sent with the header 'Content-Type: application/json', otherwise they are processed as SOAP requests. This document is restricted to the import shipment service (InsertImportShipment, CancelImportShipment).",
+    "version": "10.5.17"
+  },
+  "servers": [
+    {
+      "url": "https://ws.test.eu.micgtm.com/dtag/mic-edis-dev/services",
+      "description": "DTAG Dev"
+    },
+    {
+      "url": "https://ws.test.eu.micgtm.com/dtag/mic-edis-test/services",
+      "description": "DTAG Test"
+    }
+  ],
+  "tags": [
+    {
+      "name": "CustImportShipmentInterface",
+      "description": "ImportShipmentPort"
+    }
+  ],
+  "paths": {
+    "/CustImportShipmentInterface/InsertImportShipment": {
+      "post": {
+        "tags": [
+          "CustImportShipmentInterface"
+        ],
+        "operationId": "CustImportShipmentInterface_InsertImportShipment",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/InsertImportShipment"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TStatusResponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown service or operation."
+          },
+          "503": {
+            "description": "Services are not available yet, retry later.",
+            "headers": {
+              "Retry-After": {
+                "schema": {
+                  "type": "integer"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error."
+          }
+        }
+      }
+    },
+    "/CustImportShipmentInterface/CancelImportShipment": {
+      "post": {
+        "tags": [
+          "CustImportShipmentInterface"
+        ],
+        "operationId": "CustImportShipmentInterface_CancelImportShipment",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/CancelImportShipment"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TStatusResponse"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Unknown service or operation."
+          },
+          "503": {
+            "description": "Services are not available yet, retry later.",
+            "headers": {
+              "Retry-After": {
+                "schema": {
+                  "type": "integer"
+                }
+              }
+            }
+          },
+          "default": {
+            "description": "Error."
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "CancelImport": {
+        "type": "object",
+        "properties": {
+          "cancelStatement": {
+            "$ref": "#/components/schemas/TCancelStatement-2"
+          },
+          "customsReference": {
+            "$ref": "#/components/schemas/TCustomsReference-2"
+          },
+          "generatedLocalReferenceNumber": {
+            "type": "string"
+          },
+          "schemaVersion": {
+            "type": "number"
+          },
+          "shipmentReference": {
+            "$ref": "#/components/schemas/TShipmentReference-2"
+          }
+        }
+      },
+      "CancelImportShipment": {
+        "type": "object",
+        "properties": {
+          "cancelImportMessage": {
+            "$ref": "#/components/schemas/TCancelImportMessage"
+          }
+        }
+      },
+      "ErrorMessages": {
+        "type": "object",
+        "properties": {
+          "errorMessage": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TErrorMessageType"
+            }
+          }
+        }
+      },
+      "ImportShipment": {
+        "type": "object",
+        "properties": {
+          "invoice": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TInvoice-2"
+            }
+          },
+          "schemaVersion": {
+            "type": "number"
+          },
+          "shipment": {
+            "$ref": "#/components/schemas/TShipment"
+          }
+        }
+      },
+      "InsertImportShipment": {
+        "type": "object",
+        "properties": {
+          "importShipmentMessage": {
+            "$ref": "#/components/schemas/TImportShipMsg"
+          }
+        }
+      },
+      "TActionCode": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "parameter": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TActionCode.Parameter"
+            }
+          }
+        }
+      },
+      "TActionCode.Parameter": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          }
+        }
+      },
+      "TAddCosts-2": {
+        "type": "object",
+        "properties": {
+          "addAmount": {
+            "type": "number"
+          },
+          "addCurrency": {
+            "type": "string"
+          },
+          "addProRating": {
+            "type": "string"
+          },
+          "addType": {
+            "type": "string"
+          }
+        }
+      },
+      "TAddCostsVAT": {
+        "type": "object",
+        "properties": {
+          "addAmountVAT": {
+            "type": "number"
+          },
+          "addCurrencyVAT": {
+            "type": "string"
+          }
+        }
+      },
+      "TAddress-2": {
+        "type": "object",
+        "properties": {
+          "addrBranchNo": {
+            "type": "string"
+          },
+          "addrCtry": {
+            "type": "string"
+          },
+          "addrDistrict": {
+            "type": "string"
+          },
+          "addrEori": {
+            "type": "string"
+          },
+          "addrLoc": {
+            "type": "string"
+          },
+          "addrName": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "addrNo": {
+            "type": "string"
+          },
+          "addrNoType": {
+            "type": "string"
+          },
+          "addrState": {
+            "type": "string"
+          },
+          "addrStreet": {
+            "type": "string"
+          },
+          "addrTin": {
+            "type": "string"
+          },
+          "addrVatNumber": {
+            "type": "string"
+          },
+          "addrZip": {
+            "type": "string"
+          },
+          "email": {
+            "type": "string"
+          },
+          "partnerRelation": {
+            "type": "string"
+          }
+        }
+      },
+      "TAtlasCompSumD": {
+        "type": "object",
+        "properties": {
+          "atlasCompletionSumD": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TAtlasCompSumDEntry"
+            }
+          }
+        }
+      },
+      "TAtlasCompSumDEntry": {
+        "type": "object",
+        "properties": {
+          "creationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "creationUser": {
+            "type": "string"
+          },
+          "depositor": {
+            "type": "string"
+          },
+          "idType": {
+            "type": "string"
+          },
+          "lineNumber": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "modificationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "modificationUser": {
+            "type": "string"
+          },
+          "packageType": {
+            "type": "string"
+          },
+          "quantity": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "registrationNumber": {
+            "type": "string"
+          },
+          "spo": {
+            "type": "string"
+          },
+          "spoType": {
+            "type": "string"
+          }
+        }
+      },
+      "TAttribute-3": {
+        "type": "object",
+        "properties": {
+          "attrText": {
+            "type": "string"
+          },
+          "attrType": {
+            "type": "string"
+          },
+          "creationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "creationUser": {
+            "type": "string"
+          },
+          "modificationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "modificationUser": {
+            "type": "string"
+          }
+        }
+      },
+      "TAttributes-2": {
+        "type": "object",
+        "properties": {
+          "attribute": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TAttribute-3"
+            }
+          }
+        }
+      },
+      "TAuthHolder": {
+        "type": "object",
+        "properties": {
+          "identifier": {
+            "type": "string"
+          },
+          "referenceNumber": {
+            "type": "string"
+          },
+          "typeCode": {
+            "type": "string"
+          }
+        }
+      },
+      "TAuthHolders": {
+        "type": "object",
+        "properties": {
+          "authorisationHolder": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TAuthHolder"
+            }
+          }
+        }
+      },
+      "TBom": {
+        "type": "object",
+        "properties": {
+          "no": {
+            "type": "string"
+          },
+          "var": {
+            "type": "string"
+          }
+        }
+      },
+      "TCalcValues": {
+        "type": "object",
+        "properties": {
+          "assistValue": {
+            "type": "number"
+          },
+          "custValue": {
+            "type": "number"
+          },
+          "customsValue": {
+            "type": "number"
+          },
+          "freightEU": {
+            "type": "number"
+          },
+          "freightInternational": {
+            "type": "number"
+          },
+          "freightNational": {
+            "type": "number"
+          },
+          "freightStatVal": {
+            "type": "number"
+          },
+          "insurance": {
+            "type": "number"
+          },
+          "invAddCosts": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          },
+          "lineAddCosts": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          },
+          "netValue": {
+            "type": "number"
+          },
+          "shipAddCosts": {
+            "type": "array",
+            "items": {
+              "type": "number"
+            }
+          },
+          "statValue": {
+            "type": "number"
+          },
+          "vatAddCosts": {
+            "type": "number"
+          }
+        }
+      },
+      "TCalcValuesCust": {
+        "type": "object",
+        "properties": {
+          "addStatisticValue": {
+            "type": "number"
+          },
+          "additionalCosts1": {
+            "type": "number"
+          },
+          "additionalCosts10": {
+            "type": "number"
+          },
+          "additionalCosts11": {
+            "type": "number"
+          },
+          "additionalCosts12": {
+            "type": "number"
+          },
+          "additionalCosts13": {
+            "type": "number"
+          },
+          "additionalCosts14": {
+            "type": "number"
+          },
+          "additionalCosts15": {
+            "type": "number"
+          },
+          "additionalCosts16": {
+            "type": "number"
+          },
+          "additionalCosts17": {
+            "type": "number"
+          },
+          "additionalCosts18": {
+            "type": "number"
+          },
+          "additionalCosts19": {
+            "type": "number"
+          },
+          "additionalCosts2": {
+            "type": "number"
+          },
+          "additionalCosts20": {
+            "type": "number"
+          },
+          "additionalCosts3": {
+            "type": "number"
+          },
+          "additionalCosts4": {
+            "type": "number"
+          },
+          "additionalCosts5": {
+            "type": "number"
+          },
+          "additionalCosts6": {
+            "type": "number"
+          },
+          "additionalCosts7": {
+            "type": "number"
+          },
+          "additionalCosts8": {
+            "type": "number"
+          },
+          "additionalCosts9": {
+            "type": "number"
+          },
+          "additionalCostsVat": {
+            "type": "number"
+          },
+          "additionalStatisticalValue": {
+            "type": "number"
+          },
+          "customsValue": {
+            "type": "number"
+          },
+          "freightCostsCommunity": {
+            "type": "number"
+          },
+          "freightCostsInternational": {
+            "type": "number"
+          },
+          "netValue": {
+            "type": "number"
+          },
+          "oprIngredientsValue": {
+            "type": "number"
+          }
+        }
+      },
+      "TCancelImportMessage": {
+        "type": "object",
+        "properties": {
+          "cancelImport": {
+            "$ref": "#/components/schemas/CancelImport"
+          },
+          "messageDetail": {
+            "$ref": "#/components/schemas/TMessageDetail"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/TMicMetadata"
+          }
+        }
+      },
+      "TCancelStatement-2": {
+        "type": "object",
+        "properties": {
+          "reason": {
+            "type": "string"
+          },
+          "reasonType": {
+            "type": "string"
+          }
+        }
+      },
+      "TContainer-2": {
+        "type": "object",
+        "properties": {
+          "containerIndicator": {
+            "type": "string"
+          },
+          "containerLCLIndicator": {
+            "type": "string"
+          },
+          "containerNumber": {
+            "type": "string"
+          },
+          "containerType": {
+            "type": "string"
+          }
+        }
+      },
+      "TContainerInfo": {
+        "type": "object",
+        "properties": {
+          "detailContainerInfo": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TDetailContainerInfo"
+            }
+          }
+        }
+      },
+      "TCustIntra": {
+        "type": "object",
+        "properties": {
+          "internalReference": {
+            "type": "string"
+          },
+          "statisticalProcedure": {
+            "type": "string"
+          },
+          "vendorVatId": {
+            "type": "string"
+          }
+        }
+      },
+      "TCustIntraLine": {
+        "type": "object",
+        "properties": {
+          "additionalCostsCurrency1": {
+            "type": "string"
+          },
+          "additionalCostsCurrency2": {
+            "type": "string"
+          },
+          "additionalCostsType1": {
+            "type": "string"
+          },
+          "additionalCostsType2": {
+            "type": "string"
+          },
+          "invoiceDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "period": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "region": {
+            "type": "string"
+          },
+          "statisticalProcedure": {
+            "type": "string"
+          },
+          "statisticalValue": {
+            "type": "number"
+          },
+          "status": {
+            "type": "string"
+          }
+        }
+      },
+      "TCustomerDate-3": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "value": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          }
+        }
+      },
+      "TCustomerDates-3": {
+        "type": "object",
+        "properties": {
+          "date": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TCustomerDate-3"
+            }
+          }
+        }
+      },
+      "TCustomerFields-3": {
+        "type": "object",
+        "properties": {
+          "dates": {
+            "$ref": "#/components/schemas/TCustomerDates-3"
+          },
+          "flags": {
+            "$ref": "#/components/schemas/TCustomerFlags-3"
+          },
+          "numbers": {
+            "$ref": "#/components/schemas/TCustomerNumbers-3"
+          },
+          "texts": {
+            "$ref": "#/components/schemas/TCustomerTexts-3"
+          }
+        }
+      },
+      "TCustomerFlag-3": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "value": {
+            "type": "boolean"
+          }
+        }
+      },
+      "TCustomerFlags-3": {
+        "type": "object",
+        "properties": {
+          "flag": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TCustomerFlag-3"
+            }
+          }
+        }
+      },
+      "TCustomerNumber-3": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "value": {
+            "type": "number"
+          }
+        }
+      },
+      "TCustomerNumbers-3": {
+        "type": "object",
+        "properties": {
+          "number": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TCustomerNumber-3"
+            }
+          }
+        }
+      },
+      "TCustomerText-3": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "value": {
+            "type": "string"
+          }
+        }
+      },
+      "TCustomerTexts-3": {
+        "type": "object",
+        "properties": {
+          "text": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TCustomerText-3"
+            }
+          }
+        }
+      },
+      "TCustomsReference-2": {
+        "type": "object",
+        "properties": {
+          "registrationNumber": {
+            "type": "string"
+          }
+        }
+      },
+      "TDeclType-2": {
+        "type": "object",
+        "properties": {
+          "type1": {
+            "type": "string"
+          },
+          "type2": {
+            "type": "string"
+          }
+        }
+      },
+      "TDeferAcc": {
+        "type": "object",
+        "properties": {
+          "accountNumber1": {
+            "type": "string"
+          },
+          "accountNumber2": {
+            "type": "string"
+          }
+        }
+      },
+      "TDeferAccs": {
+        "type": "object",
+        "properties": {
+          "defermentAccount": {
+            "$ref": "#/components/schemas/TDeferAcc"
+          }
+        }
+      },
+      "TDelTerm-2": {
+        "type": "object",
+        "properties": {
+          "calculationOfFreightCosts": {
+            "type": "string"
+          },
+          "code": {
+            "type": "string"
+          },
+          "code2": {
+            "type": "string"
+          },
+          "desc": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          }
+        }
+      },
+      "TDetailContainerInfo": {
+        "type": "object",
+        "properties": {
+          "containerGrossWeight": {
+            "type": "number"
+          },
+          "containerNetWeight": {
+            "type": "number"
+          },
+          "containerNumber": {
+            "type": "string"
+          },
+          "containerPackages": {
+            "type": "number"
+          },
+          "containerSealNumber": {
+            "type": "string"
+          },
+          "creationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "creationUser": {
+            "type": "string"
+          },
+          "modificationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "modificationUser": {
+            "type": "string"
+          }
+        }
+      },
+      "TDocument-2": {
+        "type": "object",
+        "properties": {
+          "creationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "creationUser": {
+            "type": "string"
+          },
+          "docAddText": {
+            "type": "string"
+          },
+          "docAdditionalCostsCurrency": {
+            "type": "string"
+          },
+          "docAvailableFlag": {
+            "type": "boolean"
+          },
+          "docCategory": {
+            "type": "string"
+          },
+          "docCurrency": {
+            "type": "string"
+          },
+          "docDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "docIssuerCountry": {
+            "type": "string"
+          },
+          "docMeasurementUnitWriteOff": {
+            "type": "string"
+          },
+          "docNo": {
+            "type": "string"
+          },
+          "docQual": {
+            "type": "string"
+          },
+          "docQuantity": {
+            "type": "number"
+          },
+          "docStatUnit": {
+            "type": "string"
+          },
+          "docType": {
+            "type": "string"
+          },
+          "docUnit": {
+            "type": "string"
+          },
+          "docValidFrom": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "docValidTo": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "docValue": {
+            "type": "number"
+          },
+          "docWriteOffQuantity": {
+            "type": "number"
+          },
+          "modificationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "modificationUser": {
+            "type": "string"
+          }
+        }
+      },
+      "TDocuments-3": {
+        "type": "object",
+        "properties": {
+          "document": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TDocument-2"
+            }
+          }
+        }
+      },
+      "TDuties": {
+        "type": "object",
+        "properties": {
+          "duty": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TDuty"
+            }
+          }
+        }
+      },
+      "TDuty": {
+        "type": "object",
+        "properties": {
+          "addDeduct": {
+            "type": "number"
+          },
+          "amount": {
+            "type": "number"
+          },
+          "authorityDutyCode": {
+            "type": "string"
+          },
+          "calcDuty": {
+            "type": "number"
+          },
+          "calcDutyBase": {
+            "type": "number"
+          },
+          "code": {
+            "type": "string"
+          },
+          "creationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "creationUser": {
+            "type": "string"
+          },
+          "currency": {
+            "type": "string"
+          },
+          "duty": {
+            "type": "number"
+          },
+          "dutyBase": {
+            "type": "number"
+          },
+          "measure": {
+            "type": "string"
+          },
+          "measureCode": {
+            "type": "string"
+          },
+          "modificationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "modificationUser": {
+            "type": "string"
+          },
+          "numberAddCode": {
+            "type": "string"
+          },
+          "rate": {
+            "type": "number"
+          },
+          "tariffRateQuota": {
+            "type": "string"
+          },
+          "territory": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "typeAddCode": {
+            "type": "string"
+          }
+        }
+      },
+      "TDutySaving": {
+        "type": "object",
+        "properties": {
+          "addition": {
+            "type": "number"
+          },
+          "additionalCostsType": {
+            "type": "string"
+          },
+          "amount": {
+            "type": "number"
+          },
+          "calculatedAssessmentBasis": {
+            "type": "number"
+          },
+          "calculatedCustDuties": {
+            "type": "number"
+          },
+          "calculatedDuties": {
+            "type": "number"
+          },
+          "calculationBase": {
+            "type": "number"
+          },
+          "code": {
+            "type": "string"
+          },
+          "countryOfDuties": {
+            "type": "string"
+          },
+          "creationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "creationFlag": {
+            "type": "string"
+          },
+          "creationUser": {
+            "type": "string"
+          },
+          "dutyRate": {
+            "type": "number"
+          },
+          "measuresType": {
+            "type": "string"
+          },
+          "modificationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "modificationUser": {
+            "type": "string"
+          },
+          "preferentialFlag": {
+            "type": "string"
+          },
+          "unitOfMeasurment": {
+            "type": "string"
+          }
+        }
+      },
+      "TDutySavings": {
+        "type": "object",
+        "properties": {
+          "dutySaving": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TDutySaving"
+            }
+          }
+        }
+      },
+      "TDutyTax": {
+        "type": "object",
+        "properties": {
+          "additionalCostsType": {
+            "type": "string"
+          },
+          "amount": {
+            "type": "number"
+          },
+          "areaCode": {
+            "type": "string"
+          },
+          "calculatedAssessmentBasis": {
+            "type": "number"
+          },
+          "calculatedCustDuties": {
+            "type": "number"
+          },
+          "calculatedDuties": {
+            "type": "number"
+          },
+          "calculatedDutyRate": {
+            "type": "number"
+          },
+          "calculationBase": {
+            "type": "number"
+          },
+          "code": {
+            "type": "string"
+          },
+          "countryOfDuties": {
+            "type": "string"
+          },
+          "creationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "creationFlag": {
+            "type": "string"
+          },
+          "creationUser": {
+            "type": "string"
+          },
+          "dutyAmountIncreaseOrDecrease": {
+            "type": "number"
+          },
+          "dutyCodeCustomsOffice": {
+            "type": "string"
+          },
+          "dutyRate": {
+            "type": "number"
+          },
+          "indentureNumber": {
+            "type": "string"
+          },
+          "measuresType": {
+            "type": "string"
+          },
+          "modificationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "modificationUser": {
+            "type": "string"
+          },
+          "noOfAdditionalCode": {
+            "type": "string"
+          },
+          "stornoFlag": {
+            "type": "string"
+          },
+          "typeOfAdditionalCode": {
+            "type": "string"
+          },
+          "unitOfMeasurment": {
+            "type": "string"
+          }
+        }
+      },
+      "TDutyTaxes": {
+        "type": "object",
+        "properties": {
+          "dutyTax": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TDutyTax"
+            }
+          }
+        }
+      },
+      "TErrorDetail": {
+        "type": "object",
+        "properties": {
+          "additionalDetails": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TErrorDetail.AdditionalDetails"
+            }
+          },
+          "stackTrace": {
+            "type": "string"
+          },
+          "timestamp": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          }
+        }
+      },
+      "TErrorDetail.AdditionalDetails": {
+        "type": "object",
+        "properties": {
+          "key": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          },
+          "value": {
+            "type": "string"
+          }
+        }
+      },
+      "TErrorMessageType": {
+        "type": "object",
+        "properties": {
+          "details": {
+            "$ref": "#/components/schemas/TErrorDetail"
+          },
+          "errorCode": {
+            "type": "string"
+          },
+          "errorDesc": {
+            "type": "string"
+          },
+          "module": {
+            "type": "string"
+          },
+          "process": {
+            "type": "string"
+          },
+          "reference": {
+            "$ref": "#/components/schemas/TReference"
+          }
+        }
+      },
+      "TFreightCosts": {
+        "type": "object",
+        "properties": {
+          "frtAmount": {
+            "type": "number"
+          },
+          "frtCommunityAbs": {
+            "type": "number"
+          },
+          "frtCommunityCurrency": {
+            "type": "string"
+          },
+          "frtCurrency": {
+            "type": "string"
+          },
+          "frtEuNational": {
+            "type": "number"
+          },
+          "frtInland": {
+            "type": "number"
+          },
+          "frtIntCurrency": {
+            "type": "string"
+          },
+          "frtInternational": {
+            "type": "number"
+          },
+          "frtInternationalAbs": {
+            "type": "number"
+          },
+          "frtNatAbs": {
+            "type": "number"
+          },
+          "frtNatCurrency": {
+            "type": "string"
+          },
+          "frtProRating": {
+            "type": "string"
+          }
+        }
+      },
+      "TFreightCostsInv": {
+        "type": "object",
+        "properties": {
+          "frtAmount": {
+            "type": "number"
+          },
+          "frtCurrency": {
+            "type": "string"
+          },
+          "frtEuNational": {
+            "type": "number"
+          },
+          "frtInland": {
+            "type": "number"
+          },
+          "frtInternational": {
+            "type": "number"
+          },
+          "frtProRating": {
+            "type": "string"
+          }
+        }
+      },
+      "TFreightCostsLine": {
+        "type": "object",
+        "properties": {
+          "frtAmount": {
+            "type": "number"
+          },
+          "frtCurrency": {
+            "type": "string"
+          },
+          "frtEuNational": {
+            "type": "number"
+          },
+          "frtFlagPercentOrValue": {
+            "type": "string"
+          },
+          "frtInland": {
+            "type": "number"
+          },
+          "frtInternational": {
+            "type": "number"
+          }
+        }
+      },
+      "TGuarantee": {
+        "type": "object",
+        "properties": {
+          "customsRate": {
+            "type": "number"
+          },
+          "factoringBase": {
+            "type": "string"
+          },
+          "guaranteeAmount": {
+            "type": "number"
+          },
+          "guaranteeCode": {
+            "type": "string"
+          },
+          "guaranteeCurrency": {
+            "type": "string"
+          },
+          "guaranteeCustomsOffice": {
+            "type": "string"
+          },
+          "guaranteeNumber": {
+            "type": "string"
+          },
+          "guaranteeReference": {
+            "type": "string"
+          },
+          "guaranteeType": {
+            "type": "string"
+          },
+          "localBase": {
+            "type": "number"
+          }
+        }
+      },
+      "TGuarantees": {
+        "type": "object",
+        "properties": {
+          "guarantee": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TGuarantee"
+            }
+          }
+        }
+      },
+      "TImportLineAdditionalParams": {
+        "type": "object",
+        "properties": {
+          "additionalCostsIVAT": {
+            "type": "number"
+          },
+          "cancel": {
+            "type": "string"
+          },
+          "certificates": {
+            "type": "string"
+          },
+          "chargeType": {
+            "type": "string"
+          },
+          "codeNumber": {
+            "type": "string"
+          },
+          "completeInfoFlag": {
+            "type": "string"
+          },
+          "condition1": {
+            "type": "string"
+          },
+          "condition2": {
+            "type": "string"
+          },
+          "countryGroup": {
+            "type": "string"
+          },
+          "countryOfExportation": {
+            "type": "string"
+          },
+          "countryOfOrigin": {
+            "type": "string"
+          },
+          "customsCalculationCode": {
+            "type": "string"
+          },
+          "customsCalculationZ": {
+            "type": "string"
+          },
+          "customsQuantity": {
+            "type": "number"
+          },
+          "customsValue": {
+            "type": "number"
+          },
+          "defaultPrefDocSubType": {
+            "type": "string"
+          },
+          "defaultPrefDocType": {
+            "type": "string"
+          },
+          "efagen": {
+            "type": "string"
+          },
+          "establishment": {
+            "type": "string"
+          },
+          "exciseTax1": {
+            "type": "string"
+          },
+          "exciseTax2": {
+            "type": "string"
+          },
+          "exciseTax3": {
+            "type": "string"
+          },
+          "exciseTax4": {
+            "type": "string"
+          },
+          "exciseTax5": {
+            "type": "string"
+          },
+          "exciseTax6": {
+            "type": "string"
+          },
+          "exciseTaxQualificator1": {
+            "type": "string"
+          },
+          "exciseTaxQualificator2": {
+            "type": "string"
+          },
+          "exciseTaxQualificator3": {
+            "type": "string"
+          },
+          "exciseTaxQualificator4": {
+            "type": "string"
+          },
+          "exciseTaxQualificator5": {
+            "type": "string"
+          },
+          "exciseTaxQualificator6": {
+            "type": "string"
+          },
+          "exciseTaxQuantity1": {
+            "type": "number"
+          },
+          "exciseTaxQuantity2": {
+            "type": "number"
+          },
+          "exciseTaxQuantity3": {
+            "type": "number"
+          },
+          "exciseTaxQuantity4": {
+            "type": "number"
+          },
+          "exciseTaxQuantity5": {
+            "type": "number"
+          },
+          "exciseTaxQuantity6": {
+            "type": "number"
+          },
+          "exciseTaxShare1": {
+            "type": "number"
+          },
+          "exciseTaxShare2": {
+            "type": "number"
+          },
+          "exciseTaxShare3": {
+            "type": "number"
+          },
+          "exciseTaxShare4": {
+            "type": "number"
+          },
+          "exciseTaxShare5": {
+            "type": "number"
+          },
+          "exciseTaxShare6": {
+            "type": "number"
+          },
+          "exciseTaxUom1": {
+            "type": "string"
+          },
+          "exciseTaxUom2": {
+            "type": "string"
+          },
+          "exciseTaxUom3": {
+            "type": "string"
+          },
+          "exciseTaxUom4": {
+            "type": "string"
+          },
+          "exciseTaxUom5": {
+            "type": "string"
+          },
+          "exciseTaxUom6": {
+            "type": "string"
+          },
+          "exciseTaxValue1": {
+            "type": "number"
+          },
+          "exciseTaxValue2": {
+            "type": "number"
+          },
+          "exciseTaxValue3": {
+            "type": "number"
+          },
+          "exciseTaxValue4": {
+            "type": "number"
+          },
+          "exciseTaxValue5": {
+            "type": "number"
+          },
+          "exciseTaxValue6": {
+            "type": "number"
+          },
+          "importControl": {
+            "type": "string"
+          },
+          "indirectPayment": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "indirectPaymentCurrency": {
+            "type": "string"
+          },
+          "indirectPaymentFlag": {
+            "type": "string"
+          },
+          "indirectPaymentRate": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "insurance": {
+            "type": "string"
+          },
+          "ivatCosts": {
+            "type": "number"
+          },
+          "levyUnit": {
+            "type": "number"
+          },
+          "levyUnitUom": {
+            "type": "string"
+          },
+          "licenseNumber": {
+            "type": "string"
+          },
+          "licenseType": {
+            "type": "string"
+          },
+          "location": {
+            "type": "string"
+          },
+          "messageFlag22": {
+            "type": "string"
+          },
+          "messageFlag55": {
+            "type": "string"
+          },
+          "messageFlag77": {
+            "type": "string"
+          },
+          "messageFlag90": {
+            "type": "string"
+          },
+          "netWeight": {
+            "type": "number"
+          },
+          "originCountry": {
+            "type": "string"
+          },
+          "partPrice": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "positionNumber": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "prefRequestCode": {
+            "type": "string"
+          },
+          "procedure": {
+            "type": "string"
+          },
+          "procedureCode": {
+            "type": "string"
+          },
+          "purchaseCountry": {
+            "type": "string"
+          },
+          "quota": {
+            "type": "number"
+          },
+          "quota1": {
+            "type": "string"
+          },
+          "quota3": {
+            "type": "string"
+          },
+          "quotaAdditionalCode1": {
+            "type": "string"
+          },
+          "quotaAdditionalCode2": {
+            "type": "string"
+          },
+          "quotaAdditionalCode3": {
+            "type": "string"
+          },
+          "quotaAdditionalCodeFlag1": {
+            "type": "string"
+          },
+          "quotaAdditionalCodeFlag2": {
+            "type": "string"
+          },
+          "quotaAdditionalCodeFlag3": {
+            "type": "string"
+          },
+          "quotaNumber1": {
+            "type": "string"
+          },
+          "quotaNumber2": {
+            "type": "string"
+          },
+          "quotaNumber3": {
+            "type": "string"
+          },
+          "quotaQualificator": {
+            "type": "string"
+          },
+          "quotaUom": {
+            "type": "string"
+          },
+          "relecantTime": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "relecantTimePreference": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "salaryShare1": {
+            "type": "number"
+          },
+          "salaryShare2": {
+            "type": "number"
+          },
+          "salaryShare3": {
+            "type": "number"
+          },
+          "salaryShare4": {
+            "type": "number"
+          },
+          "salaryShare5": {
+            "type": "number"
+          },
+          "salaryShare6": {
+            "type": "number"
+          },
+          "salaryType1": {
+            "type": "string"
+          },
+          "salaryType2": {
+            "type": "string"
+          },
+          "salaryType3": {
+            "type": "string"
+          },
+          "salaryType4": {
+            "type": "string"
+          },
+          "salaryType5": {
+            "type": "string"
+          },
+          "salaryType6": {
+            "type": "string"
+          },
+          "shippingCountry": {
+            "type": "string"
+          },
+          "specialCaseGroup1": {
+            "type": "string"
+          },
+          "specialCaseGroup2": {
+            "type": "string"
+          },
+          "specialCaseGroup3": {
+            "type": "string"
+          },
+          "specialCaseRate1": {
+            "type": "number"
+          },
+          "specialCaseRate2": {
+            "type": "number"
+          },
+          "specialCaseRate3": {
+            "type": "number"
+          },
+          "specialCaseType1": {
+            "type": "string"
+          },
+          "specialCaseType2": {
+            "type": "string"
+          },
+          "specialCaseType3": {
+            "type": "string"
+          },
+          "specialProvision": {
+            "type": "string"
+          },
+          "specialUnit": {
+            "type": "number"
+          },
+          "specialUnitUom": {
+            "type": "string"
+          },
+          "specialValue": {
+            "type": "number"
+          },
+          "standardTreatment": {
+            "type": "string"
+          },
+          "standards": {
+            "type": "string"
+          },
+          "statisticStatus": {
+            "type": "string"
+          },
+          "subjectArea": {
+            "type": "string"
+          },
+          "tariffNumber": {
+            "type": "string"
+          },
+          "taxCode1": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "taxCode2": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "taxCode3": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "taxCode4": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "taxCode5": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "taxCode6": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "temporarity": {
+            "type": "string"
+          },
+          "tobaccoFlagNumber": {
+            "type": "string"
+          },
+          "unitCustomsQuantity": {
+            "type": "string"
+          },
+          "vehicleTobaccoCode": {
+            "type": "string"
+          }
+        }
+      },
+      "TImportLineLicense": {
+        "type": "object",
+        "properties": {
+          "code": {
+            "type": "string"
+          },
+          "date": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "notRequired": {
+            "type": "boolean"
+          },
+          "number": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          }
+        }
+      },
+      "TImportPaymentInfo": {
+        "type": "object",
+        "properties": {
+          "paymentBankBranchCode": {
+            "type": "string"
+          },
+          "paymentBankCode": {
+            "type": "string"
+          },
+          "paymentCurrency": {
+            "type": "string"
+          },
+          "paymentDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "paymentType": {
+            "type": "string"
+          }
+        }
+      },
+      "TImportRegistrationNo": {
+        "type": "object",
+        "properties": {
+          "messageRefNumber1": {
+            "type": "string"
+          },
+          "messageRefNumber2": {
+            "type": "string"
+          },
+          "messageRefNumber3": {
+            "type": "string"
+          },
+          "positionNumber1": {
+            "type": "number"
+          },
+          "positionNumber2": {
+            "type": "number"
+          },
+          "registrationNumber1": {
+            "type": "string"
+          },
+          "registrationNumber2": {
+            "type": "string"
+          },
+          "registrationNumber3": {
+            "type": "string"
+          },
+          "registrationNumber4": {
+            "type": "string"
+          }
+        }
+      },
+      "TImportShipMsg": {
+        "type": "object",
+        "properties": {
+          "importShipment": {
+            "$ref": "#/components/schemas/ImportShipment"
+          },
+          "messageDetail": {
+            "$ref": "#/components/schemas/TMessageDetail"
+          },
+          "metadata": {
+            "$ref": "#/components/schemas/TMicMetadata"
+          }
+        }
+      },
+      "TInsuranceCosts": {
+        "type": "object",
+        "properties": {
+          "insAmount": {
+            "type": "number"
+          },
+          "insCurrency": {
+            "type": "string"
+          },
+          "insProRating": {
+            "type": "string"
+          }
+        }
+      },
+      "TInsuranceCostsInv": {
+        "type": "object",
+        "properties": {
+          "insAmount": {
+            "type": "number"
+          },
+          "insCurrency": {
+            "type": "string"
+          },
+          "insProRating": {
+            "type": "string"
+          }
+        }
+      },
+      "TInsuranceCostsLine": {
+        "type": "object",
+        "properties": {
+          "insAmount": {
+            "type": "number"
+          },
+          "insCurrency": {
+            "type": "string"
+          }
+        }
+      },
+      "TInvoice-2": {
+        "type": "object",
+        "properties": {
+          "atlasCompletionSumDs": {
+            "$ref": "#/components/schemas/TAtlasCompSumD"
+          },
+          "attributes": {
+            "$ref": "#/components/schemas/TAttributes-2"
+          },
+          "documents": {
+            "$ref": "#/components/schemas/TDocuments-3"
+          },
+          "intra": {
+            "$ref": "#/components/schemas/TCustIntra"
+          },
+          "invoiceDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "invoiceHead": {
+            "$ref": "#/components/schemas/TInvoiceHead-2"
+          },
+          "invoiceLines": {
+            "$ref": "#/components/schemas/TInvoiceLines"
+          },
+          "invoiceNumber": {
+            "type": "string"
+          },
+          "invoiceVersion": {
+            "type": "string"
+          },
+          "partners": {
+            "$ref": "#/components/schemas/TPartners"
+          }
+        }
+      },
+      "TInvoiceHead-2": {
+        "type": "object",
+        "properties": {
+          "acceptanceDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "additionalCost": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TAddCosts-2"
+            }
+          },
+          "billOfLading": {
+            "type": "string"
+          },
+          "buyer": {
+            "type": "string"
+          },
+          "consignee": {
+            "type": "string"
+          },
+          "containerInfo": {
+            "$ref": "#/components/schemas/TContainer-2"
+          },
+          "containerNumber": {
+            "type": "string"
+          },
+          "contractDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "countryOfTrade": {
+            "type": "string"
+          },
+          "creationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "creationUser": {
+            "type": "string"
+          },
+          "crossingBorderDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "customerFields": {
+            "$ref": "#/components/schemas/TCustomerFields-3"
+          },
+          "deliveryTerms": {
+            "$ref": "#/components/schemas/TDelTerm-2"
+          },
+          "discount": {
+            "type": "number"
+          },
+          "disposalDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "eliCountry": {
+            "type": "string"
+          },
+          "eliUnLocationCode": {
+            "type": "string"
+          },
+          "exchangeRate": {
+            "type": "number"
+          },
+          "freight": {
+            "$ref": "#/components/schemas/TFreightCostsInv"
+          },
+          "grossWeight": {
+            "type": "number"
+          },
+          "insurance": {
+            "$ref": "#/components/schemas/TInsuranceCostsInv"
+          },
+          "invoiceCurrency": {
+            "type": "string"
+          },
+          "invoiceType": {
+            "type": "string"
+          },
+          "invoiceValue": {
+            "type": "number"
+          },
+          "modificationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "modificationUser": {
+            "type": "string"
+          },
+          "netWeight": {
+            "type": "number"
+          },
+          "packageCount": {
+            "type": "number"
+          },
+          "packageType": {
+            "type": "string"
+          },
+          "paymentInformation": {
+            "$ref": "#/components/schemas/TImportPaymentInfo"
+          },
+          "rebate": {
+            "$ref": "#/components/schemas/TRebate"
+          },
+          "referenceNumber": {
+            "type": "string"
+          },
+          "registrationNumber": {
+            "type": "string"
+          },
+          "sealNumber": {
+            "type": "string"
+          },
+          "seller": {
+            "$ref": "#/components/schemas/TAddress-2"
+          },
+          "supplier": {
+            "$ref": "#/components/schemas/TAddress-2"
+          },
+          "text": {
+            "type": "string"
+          },
+          "text2": {
+            "type": "string"
+          },
+          "timeLimit": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "transportNumber": {
+            "type": "string"
+          },
+          "transportType": {
+            "type": "string"
+          }
+        }
+      },
+      "TInvoiceLine-2": {
+        "type": "object",
+        "properties": {
+          "_package": {
+            "$ref": "#/components/schemas/TPackage-2"
+          },
+          "accountNumber": {
+            "type": "string"
+          },
+          "addCode": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "additionalCost": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TAddCosts-2"
+            }
+          },
+          "additionalCostsVAT": {
+            "$ref": "#/components/schemas/TAddCostsVAT"
+          },
+          "additionalInformation": {
+            "$ref": "#/components/schemas/TAttributes-2"
+          },
+          "additionalParams": {
+            "$ref": "#/components/schemas/TImportLineAdditionalParams"
+          },
+          "asnNumber": {
+            "type": "string"
+          },
+          "attributes": {
+            "$ref": "#/components/schemas/TAttributes-2"
+          },
+          "authorisationHolders": {
+            "$ref": "#/components/schemas/TAuthHolders"
+          },
+          "bom": {
+            "$ref": "#/components/schemas/TBom"
+          },
+          "calculatedValues": {
+            "$ref": "#/components/schemas/TCalcValues"
+          },
+          "calculatedValuesCust": {
+            "$ref": "#/components/schemas/TCalcValuesCust"
+          },
+          "containerInfo": {
+            "$ref": "#/components/schemas/TContainerInfo"
+          },
+          "countryOfOrigin": {
+            "type": "string"
+          },
+          "creationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "creationUser": {
+            "type": "string"
+          },
+          "cusCode": {
+            "type": "string"
+          },
+          "customerFields": {
+            "$ref": "#/components/schemas/TCustomerFields-3"
+          },
+          "customsProcedure": {
+            "type": "string"
+          },
+          "deliveryNote": {
+            "type": "string"
+          },
+          "documents": {
+            "$ref": "#/components/schemas/TDocuments-3"
+          },
+          "duties": {
+            "$ref": "#/components/schemas/TDuties"
+          },
+          "dutySavings": {
+            "$ref": "#/components/schemas/TDutySavings"
+          },
+          "dutyTaxes": {
+            "$ref": "#/components/schemas/TDutyTaxes"
+          },
+          "endUseIndicator": {
+            "type": "string"
+          },
+          "eudr": {
+            "$ref": "#/components/schemas/TInvoiceLine.Eudr-2"
+          },
+          "externalProcessing": {
+            "type": "string"
+          },
+          "freightCosts": {
+            "$ref": "#/components/schemas/TFreightCostsLine"
+          },
+          "grossWeight": {
+            "type": "number"
+          },
+          "importQuota": {
+            "type": "string"
+          },
+          "importQuotaKey": {
+            "type": "string"
+          },
+          "importQuotaQualifier": {
+            "type": "string"
+          },
+          "importQuotaQuantity": {
+            "type": "number"
+          },
+          "importQuotaUnitOfMeasurement": {
+            "type": "string"
+          },
+          "insuranceCosts": {
+            "$ref": "#/components/schemas/TInsuranceCostsLine"
+          },
+          "intra": {
+            "$ref": "#/components/schemas/TCustIntraLine"
+          },
+          "item": {
+            "$ref": "#/components/schemas/TItem-2"
+          },
+          "license": {
+            "$ref": "#/components/schemas/TImportLineLicense"
+          },
+          "lineNumber": {
+            "type": "number"
+          },
+          "lineValue": {
+            "type": "number"
+          },
+          "locationOfGoods": {
+            "type": "string"
+          },
+          "manualContribution": {
+            "type": "number"
+          },
+          "manualContributionCurrency": {
+            "type": "string"
+          },
+          "modificationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "modificationUser": {
+            "type": "string"
+          },
+          "netWeight": {
+            "type": "number"
+          },
+          "noCertOrigin": {
+            "type": "boolean"
+          },
+          "oprDetails": {
+            "$ref": "#/components/schemas/TOprInfo"
+          },
+          "orderNumber": {
+            "type": "string"
+          },
+          "orderPosition": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "packagesData": {
+            "$ref": "#/components/schemas/TPackagesData"
+          },
+          "partners": {
+            "$ref": "#/components/schemas/TPartners"
+          },
+          "preSupplier": {
+            "$ref": "#/components/schemas/TPreSupplier"
+          },
+          "prefCountryOfOrigin": {
+            "type": "string"
+          },
+          "prefRequestCode": {
+            "type": "string"
+          },
+          "previousDocument": {
+            "$ref": "#/components/schemas/TPrevDocs"
+          },
+          "price": {
+            "type": "number"
+          },
+          "pricing": {
+            "$ref": "#/components/schemas/TPricing"
+          },
+          "quantity": {
+            "type": "number"
+          },
+          "quantityUom": {
+            "type": "string"
+          },
+          "rebate": {
+            "$ref": "#/components/schemas/TRebateLine"
+          },
+          "receipt": {
+            "$ref": "#/components/schemas/TReceipt"
+          },
+          "referenceCurrency": {
+            "type": "string"
+          },
+          "referencePreviousProcedures": {
+            "$ref": "#/components/schemas/TRefPrevProcedures"
+          },
+          "referenceValue": {
+            "type": "number"
+          },
+          "registrationNumbers": {
+            "$ref": "#/components/schemas/TImportRegistrationNo"
+          },
+          "reportingQuantity": {
+            "type": "number"
+          },
+          "reportingQuantityUom": {
+            "type": "string"
+          },
+          "statisticalCode": {
+            "type": "string"
+          },
+          "stockExpiryDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "stockType": {
+            "type": "string"
+          },
+          "stockType2": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "text2": {
+            "type": "string"
+          },
+          "trackingNumber": {
+            "type": "string"
+          },
+          "transactionType": {
+            "type": "string"
+          },
+          "ucr": {
+            "type": "string"
+          },
+          "uniqueId": {
+            "type": "number"
+          },
+          "valuationIndicator": {
+            "type": "string"
+          },
+          "valuationMethod": {
+            "type": "string"
+          }
+        }
+      },
+      "TInvoiceLine.Eudr-2": {
+        "type": "object",
+        "properties": {
+          "countryOfProduction": {
+            "type": "string"
+          },
+          "supplierNumber": {
+            "type": "string"
+          }
+        }
+      },
+      "TInvoiceLines": {
+        "type": "object",
+        "properties": {
+          "line": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TInvoiceLine-2"
+            }
+          }
+        }
+      },
+      "TItem-2": {
+        "type": "object",
+        "properties": {
+          "brand": {
+            "type": "string"
+          },
+          "confidenceLevel": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "ctoNumber": {
+            "type": "string"
+          },
+          "manufacturerNumber": {
+            "type": "string"
+          },
+          "model": {
+            "type": "string"
+          },
+          "partDescription": {
+            "type": "string"
+          },
+          "partNumber": {
+            "type": "string"
+          },
+          "productCategory": {
+            "type": "string"
+          },
+          "productGroup": {
+            "type": "string"
+          },
+          "serialNumber": {
+            "type": "string"
+          },
+          "tariffCode": {
+            "$ref": "#/components/schemas/TTariffCode"
+          },
+          "usage": {
+            "type": "string"
+          },
+          "usageType": {
+            "type": "string"
+          }
+        }
+      },
+      "TLocationOfGoods-2": {
+        "type": "object",
+        "properties": {
+          "additionIdentifier": {
+            "type": "string"
+          },
+          "authNo": {
+            "type": "string"
+          },
+          "country": {
+            "type": "string"
+          },
+          "customsOffice": {
+            "type": "string"
+          },
+          "qual": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          }
+        }
+      },
+      "TMessageDetail": {
+        "type": "object",
+        "properties": {
+          "actionCode": {
+            "$ref": "#/components/schemas/TActionCode"
+          },
+          "messageId": {
+            "type": "string"
+          },
+          "partyId": {
+            "type": "string"
+          },
+          "sequenceNum": {
+            "type": "integer"
+          },
+          "transactionId": {
+            "type": "string"
+          }
+        }
+      },
+      "TMetaReference": {
+        "type": "object",
+        "properties": {
+          "company": {
+            "type": "string"
+          },
+          "correlationId": {
+            "type": "string"
+          },
+          "plant": {
+            "type": "string"
+          },
+          "referenceSid": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "referenceType": {
+            "type": "string"
+          }
+        }
+      },
+      "TMicMetadata": {
+        "type": "object",
+        "properties": {
+          "connectionId": {
+            "type": "string"
+          },
+          "dateTime": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "partnerId": {
+            "type": "string"
+          }
+        }
+      },
+      "TMot-2": {
+        "type": "object",
+        "properties": {
+          "meansOfTransport": {
+            "type": "string"
+          },
+          "meansOfTransportDescription": {
+            "type": "string"
+          },
+          "motCountry": {
+            "type": "string"
+          },
+          "motMode": {
+            "type": "string"
+          },
+          "motTransferName": {
+            "type": "string"
+          },
+          "motVehicle": {
+            "type": "string"
+          }
+        }
+      },
+      "TOprInfo": {
+        "type": "object",
+        "properties": {
+          "dutyGroup1": {
+            "type": "string"
+          },
+          "dutyGroup2": {
+            "type": "string"
+          },
+          "dutyGroup3": {
+            "type": "string"
+          },
+          "reductionAmount1": {
+            "type": "number"
+          },
+          "reductionAmount2": {
+            "type": "number"
+          },
+          "reductionAmount3": {
+            "type": "number"
+          }
+        }
+      },
+      "TPackage-2": {
+        "type": "object",
+        "properties": {
+          "packageCount": {
+            "type": "number"
+          },
+          "packageDescription": {
+            "type": "string"
+          },
+          "packageType": {
+            "type": "string"
+          }
+        }
+      },
+      "TPackageData": {
+        "type": "object",
+        "properties": {
+          "numberOfPackages": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "packageType": {
+            "type": "string"
+          },
+          "signo": {
+            "type": "string"
+          }
+        }
+      },
+      "TPackagesData": {
+        "type": "object",
+        "properties": {
+          "packageData": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TPackageData"
+            }
+          }
+        }
+      },
+      "TPartner-2": {
+        "type": "object",
+        "properties": {
+          "creationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "creationUser": {
+            "type": "string"
+          },
+          "customerFields": {
+            "$ref": "#/components/schemas/TCustomerFields-3"
+          },
+          "modificationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "modificationUser": {
+            "type": "string"
+          },
+          "partnerAddress": {
+            "$ref": "#/components/schemas/TAddress-2"
+          },
+          "partnerInfo": {
+            "type": "string"
+          },
+          "partnerRelation": {
+            "type": "string"
+          },
+          "partnerRole": {
+            "type": "string"
+          },
+          "partnerTelephone": {
+            "type": "string"
+          },
+          "partnerType": {
+            "type": "string"
+          }
+        }
+      },
+      "TPartners": {
+        "type": "object",
+        "properties": {
+          "partner": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TPartner-2"
+            }
+          }
+        }
+      },
+      "TPreSupplier": {
+        "type": "object",
+        "properties": {
+          "infDuty": {
+            "type": "number"
+          },
+          "infDutyCurrency": {
+            "type": "string"
+          },
+          "infDutyRate": {
+            "type": "number"
+          },
+          "infDutyValue": {
+            "type": "number"
+          }
+        }
+      },
+      "TPrevDoc": {
+        "type": "object",
+        "properties": {
+          "creationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "creationUser": {
+            "type": "string"
+          },
+          "customsDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "departureCustomsOffice": {
+            "type": "string"
+          },
+          "destinationCustomsOffice": {
+            "type": "string"
+          },
+          "modificationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "modificationUser": {
+            "type": "string"
+          },
+          "previousDocDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "previousDocNumber": {
+            "type": "string"
+          },
+          "previousDocType": {
+            "type": "string"
+          },
+          "type": {
+            "type": "string"
+          }
+        }
+      },
+      "TPrevDocs": {
+        "type": "object",
+        "properties": {
+          "previousDocument": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TPrevDoc"
+            }
+          }
+        }
+      },
+      "TPricing": {
+        "type": "object",
+        "properties": {
+          "prcDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "prcReference": {
+            "type": "string"
+          },
+          "prcSystem": {
+            "type": "string"
+          },
+          "prcType": {
+            "type": "string"
+          }
+        }
+      },
+      "TRebate": {
+        "type": "object",
+        "properties": {
+          "rebAmount": {
+            "type": "number"
+          },
+          "rebCurrency": {
+            "type": "string"
+          },
+          "rebProRating": {
+            "type": "string"
+          }
+        }
+      },
+      "TRebateLine": {
+        "type": "object",
+        "properties": {
+          "rebAmount": {
+            "type": "number"
+          },
+          "rebCurrency": {
+            "type": "string"
+          }
+        }
+      },
+      "TReceipt": {
+        "type": "object",
+        "properties": {
+          "receiptDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "receiptNumber": {
+            "type": "string"
+          }
+        }
+      },
+      "TRefPrevProcedure": {
+        "type": "object",
+        "properties": {
+          "additionalInformation": {
+            "type": "string"
+          },
+          "atlasFlag": {
+            "type": "boolean"
+          },
+          "authorisationNumber": {
+            "type": "string"
+          },
+          "customsNumber": {
+            "type": "string"
+          },
+          "deductionQualifier": {
+            "type": "string"
+          },
+          "deductionQuantity": {
+            "type": "number"
+          },
+          "deductionUnitOfMeasurement": {
+            "type": "string"
+          },
+          "grossMass": {
+            "type": "number"
+          },
+          "netMass": {
+            "type": "number"
+          },
+          "normalTreatmentFlag": {
+            "type": "boolean"
+          },
+          "packageQuantity": {
+            "type": "number"
+          },
+          "packageType": {
+            "type": "string"
+          },
+          "partNumber": {
+            "type": "string"
+          },
+          "positionNumber": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "referenceNumber": {
+            "type": "string"
+          },
+          "referenceType": {
+            "type": "string"
+          },
+          "registrationNumber": {
+            "type": "string"
+          },
+          "simpleIprApplication": {
+            "type": "boolean"
+          },
+          "statisticalQuantity": {
+            "type": "number"
+          },
+          "supervisingOffice": {
+            "type": "string"
+          },
+          "tariffNumber": {
+            "type": "string"
+          },
+          "tradeQualifier": {
+            "type": "string"
+          },
+          "tradeQuantity": {
+            "type": "number"
+          },
+          "tradeUnitOfMeasurement": {
+            "type": "string"
+          }
+        }
+      },
+      "TRefPrevProcedures": {
+        "type": "object",
+        "properties": {
+          "referencePreviousProcedure": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TRefPrevProcedure"
+            }
+          }
+        }
+      },
+      "TReference": {
+        "type": "object",
+        "properties": {
+          "company": {
+            "type": "string"
+          },
+          "correlationId": {
+            "type": "string"
+          },
+          "partnerId": {
+            "type": "string"
+          },
+          "plant": {
+            "type": "string"
+          },
+          "referenceSid": {
+            "type": "integer",
+            "format": "int64"
+          },
+          "referenceType": {
+            "type": "string"
+          },
+          "routeId": {
+            "type": "string"
+          },
+          "user": {
+            "type": "string"
+          }
+        }
+      },
+      "TShipment": {
+        "type": "object",
+        "properties": {
+          "additionalInformation": {
+            "$ref": "#/components/schemas/TAttributes-2"
+          },
+          "atlasCompletionSumDs": {
+            "$ref": "#/components/schemas/TAtlasCompSumD"
+          },
+          "attributes": {
+            "$ref": "#/components/schemas/TAttributes-2"
+          },
+          "authorisationHolders": {
+            "$ref": "#/components/schemas/TAuthHolders"
+          },
+          "company": {
+            "type": "string"
+          },
+          "containers": {
+            "$ref": "#/components/schemas/TContainerInfo"
+          },
+          "defermentAccounts": {
+            "$ref": "#/components/schemas/TDeferAccs"
+          },
+          "documentNumber": {
+            "type": "number"
+          },
+          "documents": {
+            "$ref": "#/components/schemas/TDocuments-3"
+          },
+          "guarantees": {
+            "$ref": "#/components/schemas/TGuarantees"
+          },
+          "partners": {
+            "$ref": "#/components/schemas/TPartners"
+          },
+          "plant": {
+            "type": "string"
+          },
+          "previousDocuments": {
+            "$ref": "#/components/schemas/TPrevDocs"
+          },
+          "shipmentHead": {
+            "$ref": "#/components/schemas/TShipmentHead-2"
+          },
+          "shipmentId": {
+            "type": "string"
+          },
+          "shipmentPartial": {
+            "type": "string"
+          },
+          "shipmentVersion": {
+            "type": "string"
+          }
+        }
+      },
+      "TShipmentHead-2": {
+        "type": "object",
+        "properties": {
+          "additionalCostVAT": {
+            "type": "number"
+          },
+          "additionalCosts": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TAddCosts-2"
+            }
+          },
+          "arrivalMeansIdNo": {
+            "type": "string"
+          },
+          "arrivalMeansType": {
+            "type": "string"
+          },
+          "authorizationNumber": {
+            "type": "string"
+          },
+          "broker": {
+            "type": "string"
+          },
+          "carrierNumber": {
+            "type": "string"
+          },
+          "clearenceType": {
+            "type": "string"
+          },
+          "code1": {
+            "type": "string"
+          },
+          "container": {
+            "$ref": "#/components/schemas/TContainer-2"
+          },
+          "containerIndicator": {
+            "type": "string"
+          },
+          "countryDestination": {
+            "type": "string"
+          },
+          "creationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "creationUser": {
+            "type": "string"
+          },
+          "customerFields": {
+            "$ref": "#/components/schemas/TCustomerFields-3"
+          },
+          "customsDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "customsOfficeOfDestination": {
+            "type": "string"
+          },
+          "declType": {
+            "$ref": "#/components/schemas/TDeclType-2"
+          },
+          "deferredPayment": {
+            "type": "string"
+          },
+          "departurePlace": {
+            "type": "string"
+          },
+          "departurePort": {
+            "type": "string"
+          },
+          "destinationInspectionOrganizationCode": {
+            "type": "string"
+          },
+          "destinationPlace": {
+            "type": "string"
+          },
+          "destinationPort": {
+            "type": "string"
+          },
+          "destinationRegion": {
+            "type": "string"
+          },
+          "dispatchCountry": {
+            "type": "string"
+          },
+          "entryPort": {
+            "type": "string"
+          },
+          "estArrivalDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "exportDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "freight": {
+            "$ref": "#/components/schemas/TFreightCosts"
+          },
+          "goodsLocation": {
+            "type": "string"
+          },
+          "grossWeight": {
+            "type": "number"
+          },
+          "houseWaybillDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "houseWaybillNumber": {
+            "type": "string"
+          },
+          "importDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "importState": {
+            "type": "string"
+          },
+          "insurance": {
+            "$ref": "#/components/schemas/TInsuranceCosts"
+          },
+          "lastDispatchCountry": {
+            "type": "string"
+          },
+          "licensingOrganizationCode": {
+            "type": "string"
+          },
+          "locGoods": {
+            "$ref": "#/components/schemas/TLocationOfGoods-2"
+          },
+          "modificationDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "modificationUser": {
+            "type": "string"
+          },
+          "motBorder": {
+            "$ref": "#/components/schemas/TMot-2"
+          },
+          "motBorderCrossing": {
+            "$ref": "#/components/schemas/TMot-2"
+          },
+          "motInland": {
+            "$ref": "#/components/schemas/TMot-2"
+          },
+          "mrn": {
+            "type": "string"
+          },
+          "officeEntry": {
+            "type": "string"
+          },
+          "partyConst": {
+            "type": "string"
+          },
+          "paymentType": {
+            "type": "string"
+          },
+          "period": {
+            "type": "string"
+          },
+          "placeOfDispatchDescription": {
+            "type": "string"
+          },
+          "portInspectionOrganizationCode": {
+            "type": "string"
+          },
+          "presentationsCustomsOffice": {
+            "type": "string"
+          },
+          "previousDocNumber": {
+            "type": "string"
+          },
+          "previousDocType": {
+            "type": "string"
+          },
+          "receivingOrganizationCode": {
+            "type": "string"
+          },
+          "shipmentType": {
+            "type": "string"
+          },
+          "substituteFlag": {
+            "type": "string"
+          },
+          "supervisingOffice": {
+            "type": "string"
+          },
+          "text": {
+            "type": "string"
+          },
+          "typeIdentificationOfTransportArrival": {
+            "type": "string"
+          },
+          "typeOfAirTransportation": {
+            "type": "string"
+          },
+          "typeOfImport": {
+            "type": "string"
+          },
+          "waybillDate": {
+            "$ref": "#/components/schemas/XMLGregorianCalendar"
+          },
+          "waybillNumber": {
+            "type": "string"
+          }
+        }
+      },
+      "TShipmentReference-2": {
+        "type": "object",
+        "properties": {
+          "company": {
+            "type": "string"
+          },
+          "correlationId": {
+            "type": "string"
+          },
+          "localReference": {
+            "type": "string"
+          },
+          "plant": {
+            "type": "string"
+          },
+          "systemId": {
+            "type": "integer",
+            "format": "int64"
+          }
+        }
+      },
+      "TStatus": {
+        "type": "object",
+        "properties": {
+          "errorMessages": {
+            "$ref": "#/components/schemas/ErrorMessages"
+          },
+          "reference": {
+            "$ref": "#/components/schemas/TMetaReference"
+          },
+          "status": {
+            "type": "string"
+          },
+          "warningMessages": {
+            "$ref": "#/components/schemas/WarningMessages"
+          }
+        }
+      },
+      "TStatusResponse": {
+        "type": "object",
+        "properties": {
+          "status": {
+            "$ref": "#/components/schemas/TStatus"
+          }
+        }
+      },
+      "TTariffCode": {
+        "type": "object",
+        "properties": {
+          "exciseTaxCode": {
+            "type": "string"
+          },
+          "hsCode": {
+            "type": "string"
+          },
+          "vatCode": {
+            "type": "string"
+          }
+        }
+      },
+      "WarningMessages": {
+        "type": "object",
+        "properties": {
+          "warningMessage": {
+            "type": "array",
+            "items": {
+              "$ref": "#/components/schemas/TErrorMessageType"
+            }
+          }
+        }
+      },
+      "XMLGregorianCalendar": {
+        "type": "object"
+      }
+    }
+  }
+}
