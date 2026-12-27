@@ -1,0 +1,951 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26HU911000HULVEEJ3",
+      "partyId": "P_26HU911000HULVEEJ3",
+      "sequenceNum": 1,
+      "transactionId": "26HU911000HULVEEJ3_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-12-21T13:24:17.921Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "T1",
+        "plant": "60",
+        "shipmentId": "26HU911000HULVEEJ3",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "2026-11-23T00:00:00.000Z",
+          "grossWeight": 8980,
+          "dispatchCountry": "US",
+          "destinationPlace": "EU-AUSSENGRENZE",
+          "destinationRegion": "07",
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "lkw"
+          },
+          "containerIndicator": "0",
+          "freight": {
+            "frtAmount": 3,
+            "frtEuNational": 100,
+            "frtProRating": "P"
+          },
+          "insurance": {
+            "insAmount": 0.17,
+            "insProRating": "P"
+          },
+          "period": "202611",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "1",
+            "meansOfTransport": "02",
+            "motCountry": "QU",
+            "motVehicle": "AICL632/AEAU074"
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "340263735",
+          "invoiceVersion": "21",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 251.3745,
+            "netWeight": 220.8,
+            "invoiceValue": 17097,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.8901548869503294,
+            "supplier": {
+              "addrNo": "12522322"
+            },
+            "seller": {
+              "addrNo": "12522322"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9040320776",
+                  "partDescription": "Mitnehmerscheibe (Teilesatz) zum Drehmomentuebertragen und Schwingungsdaempfen fuer Schwungrad von Kolbenverbrennungsmotor mit Selbstzuendung fuer Nutzfahrzeug, andere als oben genannt",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "84099900900"
+                  }
+                },
+                "quantity": 60,
+                "quantityUom": "ST",
+                "netWeight": 220.8,
+                "grossWeight": 251.3745,
+                "price": 284.95,
+                "lineValue": 17097,
+                "countryOfOrigin": "HU",
+                "customsProcedure": "FV-ZL",
+                "statisticalCode": "4071",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "deliveryNote": "86198071"
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263736",
+          "invoiceVersion": "20",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 7.9693,
+            "netWeight": 7,
+            "invoiceValue": 615.95,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.8901548869503294,
+            "supplier": {
+              "addrNo": "12522322"
+            },
+            "seller": {
+              "addrNo": "12522322"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9564466010",
+                  "partDescription": "STEUERGERAET ZUM ELEKTRISCHEN STEUERN VON AUTOMATIKGETRIEBEN FUER NUTZFAHRZEUG (GEN. 6 TCM SW251), FUER EINE SPANNUNG VON <= 1 000 V, ANDERWEIT WEDER GENANNT NOCH INBEGRIFFEN",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "85371098990"
+                  }
+                },
+                "quantity": 1,
+                "quantityUom": "ST",
+                "netWeight": 7,
+                "grossWeight": 7.9693,
+                "price": 615.95,
+                "lineValue": 615.95,
+                "countryOfOrigin": "MX",
+                "customsProcedure": "FV-ZL",
+                "statisticalCode": "4071",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "deliveryNote": "86199526",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y069",
+                      "docValidFrom": "2022-05-18T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263737",
+          "invoiceVersion": "20",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 7.9693,
+            "netWeight": 7,
+            "invoiceValue": 1847.85,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.8901548869503294,
+            "supplier": {
+              "addrNo": "12522322"
+            },
+            "seller": {
+              "addrNo": "12522322"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9564466210",
+                  "partDescription": "STEUERGERAET ZUM ELEKTRISCHEN STEUERN VON AUTOMATIKGETRIEBEN FUER NUTZFAHRZEUG (GEN. 6 TCM SW251), FUER EINE SPANNUNG VON <= 1 000 V, ANDERWEIT WEDER GENANNT NOCH INBEGRIFFEN",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "85371098990"
+                  }
+                },
+                "quantity": 3,
+                "quantityUom": "ST",
+                "netWeight": 7,
+                "grossWeight": 7.9693,
+                "price": 615.95,
+                "lineValue": 1847.85,
+                "countryOfOrigin": "MX",
+                "customsProcedure": "FV-ZL",
+                "statisticalCode": "4071",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "deliveryNote": "86199527",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y069",
+                      "docValidFrom": "2022-05-18T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263738",
+          "invoiceVersion": "20",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 23.2795,
+            "netWeight": 20.448,
+            "invoiceValue": 10367.64,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.8901548869503294,
+            "supplier": {
+              "addrNo": "12522322"
+            },
+            "seller": {
+              "addrNo": "12522322"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9594460510",
+                  "partDescription": "GERAETEKOMBINATION (STEUERGERAET) ZUM ELEKTRISCHEN STEUERN VON GETRIEBEN FUER NUTZFAHRZEUG, FUER EINE SPANNUNG VON <= 1.000 V, ANDERWEIT WEDER GENANNT NOCH INBEGRIFFEN",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "85371098990"
+                  }
+                },
+                "quantity": 36,
+                "quantityUom": "ST",
+                "netWeight": 20.448,
+                "grossWeight": 23.2795,
+                "price": 287.99,
+                "lineValue": 10367.64,
+                "countryOfOrigin": "MX",
+                "customsProcedure": "FV-ZL",
+                "statisticalCode": "4071",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "deliveryNote": "86199529",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y069",
+                      "docValidFrom": "2022-05-18T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263740",
+          "invoiceVersion": "20",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 7.9693,
+            "netWeight": 7,
+            "invoiceValue": 1727.94,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.8901548869503294,
+            "supplier": {
+              "addrNo": "12522322"
+            },
+            "seller": {
+              "addrNo": "12522322"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A4374461010",
+                  "partDescription": "DIAGNOSEFAEHIGES STEUERGERAET FUER AUTOMATIKGETRIEBE GENERATION 6 FUER NUTZFAHRZEUG ZUM ELEKTRISCHEN STEUERN FUER EINE SPANNUNG VON <= 1.000 V, ANDERWEIT WEDER GENANNT NOCH INBEGRIFFEN",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "85371098990"
+                  }
+                },
+                "quantity": 6,
+                "quantityUom": "ST",
+                "netWeight": 7,
+                "grossWeight": 7.9693,
+                "price": 287.99,
+                "lineValue": 1727.94,
+                "countryOfOrigin": "MX",
+                "customsProcedure": "FV-ZL",
+                "statisticalCode": "4071",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "deliveryNote": "86199530",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y069",
+                      "docValidFrom": "2022-05-18T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263741",
+          "invoiceVersion": "20",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 2226.8505,
+            "netWeight": 1956,
+            "invoiceValue": 95371.24,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.8901548869503294,
+            "supplier": {
+              "addrNo": "12522322"
+            },
+            "seller": {
+              "addrNo": "12522322"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9592700201",
+                  "partDescription": "Schaltgetriebe als Automatikgetriebe mit Retarder fuer Nutzfahrzeug (Zusammenbau). Nicht fuer industrielle Montage bestimmter Kraftfahrzeuge der Unterposition 87084020, andere",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87084050900"
+                  }
+                },
+                "quantity": 4,
+                "quantityUom": "ST",
+                "netWeight": 1956,
+                "grossWeight": 2226.8505,
+                "price": 23842.81,
+                "lineValue": 95371.24,
+                "countryOfOrigin": "HU",
+                "customsProcedure": "FV-ZL",
+                "statisticalCode": "4071",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "deliveryNote": "86198073",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263742",
+          "invoiceVersion": "20",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 556.7126,
+            "netWeight": 489,
+            "invoiceValue": 23842.81,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.8901548869503294,
+            "supplier": {
+              "addrNo": "12522322"
+            },
+            "seller": {
+              "addrNo": "12522322"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9592700201",
+                  "partDescription": "Schaltgetriebe als Automatikgetriebe mit Retarder fuer Nutzfahrzeug (Zusammenbau). Nicht fuer industrielle Montage bestimmter Kraftfahrzeuge der Unterposition 87084020, andere",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87084050900"
+                  }
+                },
+                "quantity": 1,
+                "quantityUom": "ST",
+                "netWeight": 489,
+                "grossWeight": 556.7126,
+                "price": 23842.81,
+                "lineValue": 23842.81,
+                "countryOfOrigin": "HU",
+                "customsProcedure": "FV-ZL",
+                "statisticalCode": "4071",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "deliveryNote": "86199531",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263743",
+          "invoiceVersion": "20",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 1468.6284,
+            "netWeight": 1290,
+            "invoiceValue": 140201.64,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.8901548869503294,
+            "supplier": {
+              "addrNo": "12522322"
+            },
+            "seller": {
+              "addrNo": "12522322"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A4372700101",
+                  "partDescription": "SCHALTGETRIEBE ALS AUTOMATIKGETRIEBE FUER NUTZFAHRZEUG. NICHT FUER DIE INDUSTRIELLE MONTAGE VON BESTIMMTEN KRAFTFAHRZEUGEN DER UNTERPOS. 8708.40.20",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87084050900"
+                  }
+                },
+                "quantity": 12,
+                "quantityUom": "ST",
+                "netWeight": 1290,
+                "grossWeight": 1468.6284,
+                "price": 11683.47,
+                "lineValue": 140201.64,
+                "countryOfOrigin": "HU",
+                "customsProcedure": "FV-ZL",
+                "statisticalCode": "4071",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "deliveryNote": "86199532",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263744",
+          "invoiceVersion": "20",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 1468.6284,
+            "netWeight": 1290,
+            "invoiceValue": 34580.88,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.8901548869503294,
+            "supplier": {
+              "addrNo": "12522322"
+            },
+            "seller": {
+              "addrNo": "12522322"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9562705401",
+                  "partDescription": "SCHALTGETRIEBE ALS AUTOMATIKGETRIEBE-ZUSAMMENBAU FUER NUTZFAHRZEUGE. NICHT FUER INDUSTRIELLE MONTAGE BESTIMMTER KRAFTFAHRZEUGE DER UST. 8708.40.20",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87084050900"
+                  }
+                },
+                "quantity": 3,
+                "quantityUom": "ST",
+                "netWeight": 1290,
+                "grossWeight": 1468.6284,
+                "price": 11526.96,
+                "lineValue": 34580.88,
+                "countryOfOrigin": "HU",
+                "customsProcedure": "FV-ZL",
+                "statisticalCode": "4071",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "deliveryNote": "86199533",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263745",
+          "invoiceVersion": "20",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 1468.6284,
+            "netWeight": 1290,
+            "invoiceValue": 7753.57,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.8901548869503294,
+            "supplier": {
+              "addrNo": "12522322"
+            },
+            "seller": {
+              "addrNo": "12522322"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9562705101",
+                  "partDescription": "SCHALTGETRIEBE ALS AUTOMATIKGETRIEBE-ZUSAMMENBAU FUER NUTZFAHRZEUGE. NICHT FUER INDUSTRIELLE MONTAGE BESTIMMTER KFZ DER UPOS. 8708 40 20",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87084050900"
+                  }
+                },
+                "quantity": 1,
+                "quantityUom": "ST",
+                "netWeight": 1290,
+                "grossWeight": 1468.6284,
+                "price": 7753.57,
+                "lineValue": 7753.57,
+                "countryOfOrigin": "HU",
+                "customsProcedure": "FV-ZL",
+                "statisticalCode": "4071",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "deliveryNote": "86199534",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263746",
+          "invoiceVersion": "20",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 1468.6284,
+            "netWeight": 1290,
+            "invoiceValue": 23053.92,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.8901548869503294,
+            "supplier": {
+              "addrNo": "12522322"
+            },
+            "seller": {
+              "addrNo": "12522322"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A0022704901",
+                  "partDescription": "SCHALTGETRIEBE ALS AUTOMATIKGETRIEBE-ZUSAMMENBAU FUER NUTZFAHRZEUG. KEIN FUER INDUSTRIELLE MONTAGE BESTIMMTER KRAFTFAHRZEUGE UNTERPOS. 8708 40 20",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87084050900"
+                  }
+                },
+                "quantity": 2,
+                "quantityUom": "ST",
+                "netWeight": 1290,
+                "grossWeight": 1468.6284,
+                "price": 11526.96,
+                "lineValue": 23053.92,
+                "countryOfOrigin": "HU",
+                "customsProcedure": "FV-ZL",
+                "statisticalCode": "4071",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "deliveryNote": "86199535",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263747",
+          "invoiceVersion": "22",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 5.8403,
+            "netWeight": 5.13,
+            "invoiceValue": 4408.92,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.8901548869503294,
+            "supplier": {
+              "addrNo": "12522322"
+            },
+            "seller": {
+              "addrNo": "12522322"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A0452600009",
+                  "partDescription": "GERAETEKOMBINATION ZUM ELEKTRISCHEN SCHALTEN ODER STEUERN VON GETRIEBEN FUER NUTZFAHRZEUGE, FUER EINE SPANNUNG VON <= 1.000 V, ANDERWEIT WEDER GENANNT NOCH INBEGRIFFEN",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "85371098990"
+                  }
+                },
+                "quantity": 18,
+                "quantityUom": "ST",
+                "netWeight": 5.13,
+                "grossWeight": 5.8403,
+                "price": 244.94,
+                "lineValue": 4408.92,
+                "countryOfOrigin": "US",
+                "customsProcedure": "FV-ZL",
+                "statisticalCode": "4071",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "deliveryNote": "86199528",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y069",
+                      "docValidFrom": "2022-05-18T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "340263748",
+          "invoiceVersion": "20",
+          "invoiceDate": "2026-11-18T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 17.5211,
+            "netWeight": 15.39,
+            "invoiceValue": 13226.76,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SZENTGOTTHÁRD",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.8901548869503294,
+            "supplier": {
+              "addrNo": "12522322"
+            },
+            "seller": {
+              "addrNo": "12522322"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A0452600009",
+                  "partDescription": "GERAETEKOMBINATION ZUM ELEKTRISCHEN SCHALTEN ODER STEUERN VON GETRIEBEN FUER NUTZFAHRZEUGE, FUER EINE SPANNUNG VON <= 1.000 V, ANDERWEIT WEDER GENANNT NOCH INBEGRIFFEN",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "85371098990"
+                  }
+                },
+                "quantity": 54,
+                "quantityUom": "ST",
+                "netWeight": 15.39,
+                "grossWeight": 17.5211,
+                "price": 244.94,
+                "lineValue": 13226.76,
+                "countryOfOrigin": "US",
+                "customsProcedure": "FV-ZL",
+                "statisticalCode": "4071",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "deliveryNote": "86199580",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y069",
+                      "docValidFrom": "2022-05-18T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

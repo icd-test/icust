@@ -1,0 +1,548 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26GB000060YRGTEPJ0",
+      "partyId": "P_26GB000060YRGTEPJ0",
+      "sequenceNum": 1,
+      "transactionId": "26GB000060YRGTEPJ0_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-12-21T13:24:17.921Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "T1",
+        "plant": "60",
+        "shipmentId": "26GB000060YRGTEPJ0",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "2026-11-10T00:00:00.000Z",
+          "grossWeight": 8816,
+          "dispatchCountry": "GB",
+          "destinationPlace": "EU-AUSSENGRENZE",
+          "destinationRegion": "07",
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "LKW"
+          },
+          "containerIndicator": "0",
+          "freight": {
+            "frtAmount": 4.2,
+            "frtInternational": 100,
+            "frtProRating": "P"
+          },
+          "insurance": {
+            "insAmount": 0.17,
+            "insProRating": "P"
+          },
+          "period": "202611",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "3",
+            "meansOfTransport": "01",
+            "motCountry": "QU",
+            "motVehicle": "KN6051K/KN812PC"
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "10001826",
+          "invoiceVersion": "25",
+          "invoiceDate": "2026-11-05T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 8541.908,
+            "netWeight": 5472.466,
+            "invoiceValue": 27719.62,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "WELLINGBOROUGH",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15514375"
+            },
+            "seller": {
+              "addrNo": "15514375"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603257409",
+                  "partDescription": "Lagerbock fuer Federblatt-Hinterfederung im Fahrwerk von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 36,
+                "quantityUom": "ST",
+                "netWeight": 1310.4,
+                "grossWeight": 2045.388,
+                "price": 157.76,
+                "lineValue": 5679.36,
+                "countryOfOrigin": "IN",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "deliveryNote": "1001826",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 2,
+                "item": {
+                  "partNumber": "A9613258309",
+                  "partDescription": "Lagerbock fuer Blattfeder der Hinterfederung (Vorlaufachse) fuer Nutzfahrzeuge. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 18,
+                "quantityUom": "ST",
+                "netWeight": 612,
+                "grossWeight": 955.2636,
+                "price": 206.77,
+                "lineValue": 3721.86,
+                "countryOfOrigin": "CN",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 3,
+                "item": {
+                  "partNumber": "A9613257109",
+                  "partDescription": "Lagerbock fuer Vorlaufachse links 17,5 Zoll von Nutzfahrzeugen zur Federaufhaengung. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 5,
+                "quantityUom": "ST",
+                "netWeight": 185,
+                "grossWeight": 288.7643,
+                "price": 197.01,
+                "lineValue": 985.05,
+                "countryOfOrigin": "IN",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 4,
+                "item": {
+                  "partNumber": "A9603257509",
+                  "partDescription": "Lagerbock fuer Blattfeder der Hinterfederung von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 36,
+                "quantityUom": "ST",
+                "netWeight": 1328.4,
+                "grossWeight": 2073.484,
+                "price": 157.76,
+                "lineValue": 5679.36,
+                "countryOfOrigin": "IN",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 5,
+                "item": {
+                  "partNumber": "A9613258409",
+                  "partDescription": "Lagerbock rechts fuer Blattfeder an Vorlaufachse von Nutzfahrzeug (22,5 Zoll). Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 18,
+                "quantityUom": "ST",
+                "netWeight": 627.12,
+                "grossWeight": 978.8643,
+                "price": 206.77,
+                "lineValue": 3721.86,
+                "countryOfOrigin": "CN",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 6,
+                "item": {
+                  "partNumber": "A9613257209",
+                  "partDescription": "Lagerbock fuer Blattfederung der Vorlaufachse rechts (17,5 Zoll) von Nutzfahrzeug. Nicht aus gesenkgeschmiedetem Stahl; andere als oben genannt.",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 5,
+                "quantityUom": "ST",
+                "netWeight": 185,
+                "grossWeight": 288.7643,
+                "price": 197.01,
+                "lineValue": 985.05,
+                "countryOfOrigin": "IN",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 7,
+                "item": {
+                  "partNumber": "A9603203335",
+                  "partDescription": "Befestigungsplatte fuer Zusammenbauten der Federn und Federaufhaengung im Fahrgestell von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 110,
+                "quantityUom": "ST",
+                "netWeight": 583.55,
+                "grossWeight": 910.8564,
+                "price": 25.6,
+                "lineValue": 2816,
+                "countryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 8,
+                "item": {
+                  "partNumber": "A9603200535",
+                  "partDescription": "Befestigungsplatte fuer Zusammenbauten der Federn und Federaufhaengung im Fahrgestell von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 32,
+                "quantityUom": "ST",
+                "netWeight": 200.896,
+                "grossWeight": 313.5762,
+                "price": 30.7,
+                "lineValue": 982.4,
+                "countryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 9,
+                "item": {
+                  "partNumber": "A9603266200",
+                  "partDescription": "Stossdaempfer fuer Nutzfahrzeug (hinterer mit Drehstab fuer Federaufhaengung). Kein fuer industrielle Montage bestimmter Fahrzeuge Unterpos. 8708.80.20, andere als oben genannt",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088035900"
+                  }
+                },
+                "quantity": 48,
+                "quantityUom": "ST",
+                "netWeight": 199.2,
+                "grossWeight": 310.9289,
+                "price": 30.16,
+                "lineValue": 1447.68,
+                "countryOfOrigin": "CZ",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 10,
+                "item": {
+                  "partNumber": "A9603260104",
+                  "partDescription": "Stossdaempfer fuer Nutzfahrzeug (hinterer mit Drehstab fuer Federaufhaengung). Kein fuer industrielle Montage bestimmter Fahrzeuge Unterpos. 8708.80.20, andere als oben genannt",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088035900"
+                  }
+                },
+                "quantity": 60,
+                "quantityUom": "ST",
+                "netWeight": 240.9,
+                "grossWeight": 376.018,
+                "price": 28.35,
+                "lineValue": 1701,
+                "countryOfOrigin": "CZ",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "10001824",
+          "invoiceVersion": "20",
+          "invoiceDate": "2026-11-05T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 274.092,
+            "netWeight": 175.6,
+            "invoiceValue": 1912,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "WELLINGBOROUGH",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15514375"
+            },
+            "seller": {
+              "addrNo": "15514375"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603260978",
+                  "partDescription": "Teil von Aufhaengesystemen fuer Nutzfahrzeug: Konsole fuer hinteren Stossdaempfer, Drehstab, andere als oben genannt.",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088099900"
+                  }
+                },
+                "quantity": 100,
+                "quantityUom": "ST",
+                "netWeight": 175.6,
+                "grossWeight": 274.092,
+                "price": 19.12,
+                "lineValue": 1912,
+                "countryOfOrigin": "IN",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "deliveryNote": "10001824",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

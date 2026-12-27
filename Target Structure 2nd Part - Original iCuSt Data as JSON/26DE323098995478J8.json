@@ -1,0 +1,130 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26DE323098995478J8",
+      "partyId": "P_26DE323098995478J8",
+      "sequenceNum": 1,
+      "transactionId": "26DE323098995478J8_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-12-21T13:24:17.921Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "T1",
+        "plant": "60",
+        "shipmentId": "26DE323098995478J8",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "2026-11-06T00:00:00.000Z",
+          "grossWeight": 277,
+          "dispatchCountry": "TR",
+          "destinationPlace": "EU-AUSSENGRENZE",
+          "destinationRegion": "07",
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "OS91KD"
+          },
+          "containerIndicator": "0",
+          "freight": {
+            "frtAmount": 4.2,
+            "frtInternational": 100,
+            "frtProRating": "P"
+          },
+          "insurance": {
+            "insAmount": 0.17,
+            "insProRating": "P"
+          },
+          "period": "202611",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "3",
+            "meansOfTransport": "01",
+            "motCountry": "NL",
+            "motVehicle": "OS91KD"
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "EA02026000003235",
+          "invoiceVersion": "16",
+          "invoiceDate": "2026-10-22T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 277,
+            "netWeight": 209.95,
+            "invoiceValue": 2493.4,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "GAZIEMIR / IZMIR",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15384324"
+            },
+            "seller": {
+              "addrNo": "15384324"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A4722000370",
+                  "partDescription": "RIEMENSPANNER ALS RIEMENSCHEIBE MIT SPANNROLLE AUS STAHLBLECH UND HALTERUNG AUS ALUMINIUMLEGIERUNG FUER NUTZFAHRZEUGMOTOREN",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "84835080900"
+                  }
+                },
+                "quantity": 130,
+                "quantityUom": "ST",
+                "netWeight": 209.95,
+                "grossWeight": 277,
+                "price": 19.18,
+                "lineValue": 2493.4,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "80191167",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "349400342",
+                      "docDate": "2026-10-23T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "1359681",
+                      "docDate": "2026-10-23T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26GB000060NTVMQ7J7",
+      "partyId": "P_26GB000060NTVMQ7J7",
+      "sequenceNum": 1,
+      "transactionId": "26GB000060NTVMQ7J7_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-12-21T13:24:17.921Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "T1",
+        "plant": "60",
+        "shipmentId": "26GB000060NTVMQ7J7",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "2026-11-16T00:00:00.000Z",
+          "grossWeight": 3285.6,
+          "dispatchCountry": "GB",
+          "destinationPlace": "EU-AUSSENGRENZE",
+          "destinationRegion": "07",
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "KN9310K/KN213PE"
+          },
+          "containerIndicator": "0",
+          "freight": {
+            "frtAmount": 4.2,
+            "frtInternational": 100,
+            "frtProRating": "P"
+          },
+          "insurance": {
+            "insAmount": 0.17,
+            "insProRating": "P"
+          },
+          "period": "202611",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "3",
+            "meansOfTransport": "01",
+            "motCountry": "GB",
+            "motVehicle": "KN9310K/KN213PE"
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "355197",
+          "invoiceVersion": "16",
+          "invoiceDate": "2026-11-11T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 3285.6,
+            "netWeight": 2355.2,
+            "invoiceValue": 7905.6,
+            "invoiceCurrency": "GBP",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "DRONFIELD",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1.1929615269907545,
+            "supplier": {
+              "addrNo": "18531392"
+            },
+            "seller": {
+              "addrNo": "18531392"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603431720",
+                  "partDescription": "KONSOLE (OBERE LINKS) FUER ENERGIESPEICHERUNG BEI ALTERNATIVEN ANTRIEBEN VON NUTZFAHRZEUGEN. NICHT AUS GESENKGESCHMIEDETEM STAHL",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 60,
+                "quantityUom": "ST",
+                "netWeight": 883.2,
+                "grossWeight": 1232.1,
+                "price": 49.41,
+                "lineValue": 2964.6,
+                "countryOfOrigin": "GB",
+                "prefCountryOfOrigin": "GB",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "355197",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "355197",
+                      "docDate": "2026-11-11T00:00:00.000Z",
+                      "docType": "U116",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 2,
+                "item": {
+                  "partNumber": "A9603432120",
+                  "partDescription": "KONSOLE OBEN RECHTS ZUR MONTAGE VON ENERGIESPEICHERN FUER NUTZFAHRZEUGE. NICHT AUS GESENKGESCHMIEDETEM STAHL",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 100,
+                "quantityUom": "ST",
+                "netWeight": 1472,
+                "grossWeight": 2053.5,
+                "price": 49.41,
+                "lineValue": 4941,
+                "countryOfOrigin": "GB",
+                "prefCountryOfOrigin": "GB",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "355197",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "355197",
+                      "docDate": "2026-11-11T00:00:00.000Z",
+                      "docType": "U116",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

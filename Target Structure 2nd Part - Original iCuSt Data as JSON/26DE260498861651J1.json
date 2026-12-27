@@ -1,0 +1,267 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26DE260498861651J1",
+      "partyId": "P_26DE260498861651J1",
+      "sequenceNum": 1,
+      "transactionId": "26DE260498861651J1_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-12-21T13:24:17.921Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "T1",
+        "plant": "60",
+        "shipmentId": "26DE260498861651J1",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "2026-11-02T00:00:00.000Z",
+          "grossWeight": 507,
+          "dispatchCountry": "JP",
+          "destinationPlace": "EU-AUSSENGRENZE",
+          "destinationRegion": "07",
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "ME GR 58"
+          },
+          "containerIndicator": "0",
+          "freight": {
+            "frtAmount": 3,
+            "frtEuNational": 100,
+            "frtProRating": "P"
+          },
+          "insurance": {
+            "insAmount": 0.17,
+            "insProRating": "P"
+          },
+          "period": "202611",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "1",
+            "meansOfTransport": "02",
+            "motCountry": "DE",
+            "motVehicle": "ME GR 58"
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "EAS-9300079746",
+          "invoiceVersion": "16",
+          "invoiceDate": "2026-10-30T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "P",
+            "grossWeight": 150.7134,
+            "netWeight": 96,
+            "invoiceValue": 16886.4,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "RATINGEN",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.8901548869503294,
+            "supplier": {
+              "addrNo": "11229101"
+            },
+            "seller": {
+              "addrNo": "11229101"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A0454460303",
+                  "partDescription": "SCHALTTAFEL, SCHALTSCHRANK ODER AEHNL. GERAETEKOMBINATION ZUM ELEKTR. STEUERN FUER NUTZFAHRZEUG ALS STG DISPLAY ICS03 SCHWARZ, SPANNUNG <=1.000 V, ANDERWEIT WEDER GENANNT NOCH INBEGRIFFEN",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "85371098990"
+                  }
+                },
+                "quantity": 80,
+                "quantityUom": "ST",
+                "netWeight": 96,
+                "grossWeight": 150.7134,
+                "price": 211.08,
+                "lineValue": 16886.4,
+                "countryOfOrigin": "TH",
+                "customsProcedure": "FV-ZL",
+                "statisticalCode": "4071",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "deliveryNote": "99397980",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y069",
+                      "docValidFrom": "2022-05-18T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "EAS-9300079740",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-10-30T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "P",
+            "grossWeight": 220.6445,
+            "netWeight": 140.544,
+            "invoiceValue": 23159.52,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "RATINGEN",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.8901548869503294,
+            "supplier": {
+              "addrNo": "11229101"
+            },
+            "seller": {
+              "addrNo": "11229101"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A0454460222",
+                  "partDescription": "DIAGNOSEFAEHIGES STEUERGERAET MIT DISPLAY CD SCHWARZ ZUM ELEKTRISCHEN STEUERN FUER NUTZFAHRZEUG-FAHRGESTELL, FUER EINE SPANNUNG <= 1.000 V, ANDERWEIT WEDER GENANNT NOCH INBEGRIFFEN",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "85371098990"
+                  }
+                },
+                "quantity": 144,
+                "quantityUom": "ST",
+                "netWeight": 140.544,
+                "grossWeight": 220.6445,
+                "price": 160.83,
+                "lineValue": 23159.52,
+                "countryOfOrigin": "TH",
+                "customsProcedure": "FV-ZL",
+                "statisticalCode": "4071",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "deliveryNote": "99397978",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y069",
+                      "docValidFrom": "2022-05-18T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "EAS-9300079736",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-10-30T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "P",
+            "grossWeight": 135.6421,
+            "netWeight": 86.4,
+            "invoiceValue": 15197.76,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "RATINGEN",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.8901548869503294,
+            "supplier": {
+              "addrNo": "11229101"
+            },
+            "seller": {
+              "addrNo": "11229101"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A0454460403",
+                  "partDescription": "GERAETEKOMBINATION ZUM ELEKTRISCHEN STEUERN MIT DISPLAY (CHROM) ALS DIAGNOSEFAEHIGES STEUERGERAET FUER ELEKTRISCHE AUSRUESTUNG DES FAHRGESTELLS VON NUTZFAHRZEUGEN, FUER EINE SPANNUNG VON <= 1.000 V, ANDERWEIT WEDER GENANNT NOCH INBEGRIFFEN",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "85371098990"
+                  }
+                },
+                "quantity": 72,
+                "quantityUom": "ST",
+                "netWeight": 86.4,
+                "grossWeight": 135.6421,
+                "price": 211.08,
+                "lineValue": 15197.76,
+                "countryOfOrigin": "TH",
+                "customsProcedure": "FV-ZL",
+                "statisticalCode": "4071",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "deliveryNote": "99397981",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y069",
+                      "docValidFrom": "2022-05-18T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

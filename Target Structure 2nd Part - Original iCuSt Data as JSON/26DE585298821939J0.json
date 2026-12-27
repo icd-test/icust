@@ -1,0 +1,127 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26DE585298821939J0",
+      "partyId": "P_26DE585298821939J0",
+      "sequenceNum": 1,
+      "transactionId": "26DE585298821939J0_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-12-21T13:24:17.921Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "T1",
+        "plant": "60",
+        "shipmentId": "26DE585298821939J0",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "2026-11-02T00:00:00.000Z",
+          "grossWeight": 2373,
+          "dispatchCountry": "CN",
+          "destinationPlace": "EU-AUSSENGRENZE",
+          "destinationRegion": "07",
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "RP-LT-190"
+          },
+          "containerIndicator": "0",
+          "freight": {
+            "frtAmount": 3,
+            "frtEuNational": 100,
+            "frtProRating": "P"
+          },
+          "insurance": {
+            "insAmount": 0.17,
+            "insProRating": "P"
+          },
+          "period": "202611",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "1",
+            "meansOfTransport": "02",
+            "motCountry": "DE",
+            "motVehicle": "RP-LT-190"
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "EAS-HUITONG-01055413",
+          "invoiceVersion": "18",
+          "invoiceDate": "2026-10-29T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "P",
+            "grossWeight": 2373,
+            "netWeight": 1494,
+            "invoiceValue": 6789.6,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "PHILIPPSBURG",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15138779"
+            },
+            "seller": {
+              "addrNo": "15138779"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603102039",
+                  "partDescription": "Stabilisator fuer Aufhaengesysteme von Nutzfahrzeugen in Fahrgestellrahmen-Zusammenbauten (stabilisiert gegen Wankbewegungen). Nicht fuer industrielle Montage bestimmter Kraftfahrzeuge der Unterposition 8708 80 20",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088055000"
+                  }
+                },
+                "quantity": 90,
+                "quantityUom": "ST",
+                "netWeight": 1494,
+                "grossWeight": 2373,
+                "price": 75.44,
+                "lineValue": 6789.6,
+                "countryOfOrigin": "CN",
+                "customsProcedure": "FV-ZL",
+                "statisticalCode": "4071",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "deliveryNote": "1055413",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

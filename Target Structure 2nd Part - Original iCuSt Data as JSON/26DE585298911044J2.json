@@ -1,0 +1,365 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26DE585298911044J2",
+      "partyId": "P_26DE585298911044J2",
+      "sequenceNum": 1,
+      "transactionId": "26DE585298911044J2_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-12-21T13:24:17.921Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "T1",
+        "plant": "60",
+        "shipmentId": "26DE585298911044J2",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "2026-11-04T00:00:00.000Z",
+          "grossWeight": 10378.05,
+          "dispatchCountry": "CN",
+          "destinationPlace": "EU-AUSSENGRENZE",
+          "destinationRegion": "07",
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "RP LT 190"
+          },
+          "containerIndicator": "0",
+          "freight": {
+            "frtAmount": 3,
+            "frtEuNational": 100,
+            "frtProRating": "P"
+          },
+          "insurance": {
+            "insAmount": 0.17,
+            "insProRating": "P"
+          },
+          "period": "202611",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "1",
+            "meansOfTransport": "02",
+            "motCountry": "DE",
+            "motVehicle": "RP LT 190"
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "EAS-1056892",
+          "invoiceVersion": "27",
+          "invoiceDate": "2026-10-30T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "P",
+            "grossWeight": 10378.05,
+            "netWeight": 8607.959,
+            "invoiceValue": 235407.61,
+            "invoiceCurrency": "CNY",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "MANNHEIM",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.13333511113481514,
+            "supplier": {
+              "addrNo": "15322704"
+            },
+            "seller": {
+              "addrNo": "15322704"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603505105",
+                  "partDescription": "Dreieckslenker als Teil des Aufhaengesystems fuer Nutzfahrzeug-Hinterachse, andere als oben genannt.",
+                  "productGroup": "AV_PKWS",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088099900"
+                  }
+                },
+                "quantity": 24,
+                "quantityUom": "ST",
+                "netWeight": 732.48,
+                "grossWeight": 883.103,
+                "price": 774.38,
+                "lineValue": 18585.12,
+                "countryOfOrigin": "CN",
+                "customsProcedure": "AVB-ZL",
+                "statisticalCode": "5171",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "stockType": "NFZS",
+                "deliveryNote": "1056892",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 2,
+                "item": {
+                  "partNumber": "A9603505405",
+                  "partDescription": "Dreieckslenker als Aufhaengungsteil fuer NFZ-Hinterachse. Kein fuer industrielle Montage KF Unterpos. 8708.80.20; keine Stossdaempfer, Stabilisatoren oder Drehstabfedern; nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productGroup": "AV_PKWS",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088099900"
+                  }
+                },
+                "quantity": 40,
+                "quantityUom": "ST",
+                "netWeight": 1284,
+                "grossWeight": 1548.0343,
+                "price": 782.88,
+                "lineValue": 31315.2,
+                "countryOfOrigin": "CN",
+                "customsProcedure": "AVB-ZL",
+                "statisticalCode": "5171",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "stockType": "NFZS",
+                "deliveryNote": "1056892",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 3,
+                "item": {
+                  "partNumber": "A9603501806",
+                  "partDescription": "Laengslenker als Teil des Aufhaengesystems fuer Hinterachse von Nutzfahrzeugen, andere als oben genannt.",
+                  "productGroup": "AV_PKWS",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088099900"
+                  }
+                },
+                "quantity": 180,
+                "quantityUom": "ST",
+                "netWeight": 1989.18,
+                "grossWeight": 2398.2235,
+                "price": 290.91,
+                "lineValue": 52363.8,
+                "countryOfOrigin": "CN",
+                "customsProcedure": "AVB-ZL",
+                "statisticalCode": "5171",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "stockType": "NFZS",
+                "deliveryNote": "1056892",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 4,
+                "item": {
+                  "partNumber": "A9603501706",
+                  "partDescription": "Laengslenker als Teil des Aufhaengesystems fuer Hinterachse von Nutzfahrzeugen, andere als oben genannt.",
+                  "productGroup": "AV_PKWS",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088099900"
+                  }
+                },
+                "quantity": 72,
+                "quantityUom": "ST",
+                "netWeight": 665.424,
+                "grossWeight": 802.258,
+                "price": 304.14,
+                "lineValue": 21898.08,
+                "countryOfOrigin": "CN",
+                "customsProcedure": "AVB-ZL",
+                "statisticalCode": "5171",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "stockType": "NFZS",
+                "deliveryNote": "1056892",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 5,
+                "item": {
+                  "partNumber": "A9603504605",
+                  "partDescription": "Dreieckslenker als Aufhaengungsteil fuer NFZ-Hinterachse. Kein fuer industrielle Montage KF Unterpos. 8708.80.20; keine Stossdaempfer, Stabilisatoren oder Drehstabfedern; nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productGroup": "AV_PKWS",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088099900"
+                  }
+                },
+                "quantity": 112,
+                "quantityUom": "ST",
+                "netWeight": 2240,
+                "grossWeight": 2700.6207,
+                "price": 554.68,
+                "lineValue": 62124.16,
+                "countryOfOrigin": "CN",
+                "customsProcedure": "AVB-ZL",
+                "statisticalCode": "5171",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "stockType": "NFZS",
+                "deliveryNote": "1056892",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 6,
+                "item": {
+                  "partNumber": "A9603504505",
+                  "partDescription": "Dreieckslenker fuer Aufhaengesysteme von Nutzfahrzeugen (Hinterachse). Kein Stossdaempfer, Stabilisator, Drehstabfeder; nicht aus gesenkgeschmiedetem Stahl; nicht f. industrielle Montage Unterpos. 8708.80.20, andere als oben genannt",
+                  "productGroup": "AV_PKWS",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088099900"
+                  }
+                },
+                "quantity": 60,
+                "quantityUom": "ST",
+                "netWeight": 1050,
+                "grossWeight": 1265.9159,
+                "price": 545.8,
+                "lineValue": 32748,
+                "countryOfOrigin": "CN",
+                "customsProcedure": "AVB-ZL",
+                "statisticalCode": "5171",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "stockType": "NFZS",
+                "deliveryNote": "1056892",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 7,
+                "item": {
+                  "partNumber": "A9423260350",
+                  "partDescription": "Gummi-Metallteil aus Weichkautschuk als Fuehrungs-Buchse fuer hinteren Stossdaempfer oder Drehstab von Nutzfahrzeugen. Nicht aus Zellkautschuk, andere als oben genannt",
+                  "productGroup": "AV_PKWS",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "40169952900"
+                  }
+                },
+                "quantity": 225,
+                "quantityUom": "ST",
+                "netWeight": 646.875,
+                "grossWeight": 779.8946,
+                "price": 72.77,
+                "lineValue": 16373.25,
+                "countryOfOrigin": "CN",
+                "customsProcedure": "AVB-ZL",
+                "statisticalCode": "5171",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "stockType": "NFZS",
+                "deliveryNote": "1056892"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

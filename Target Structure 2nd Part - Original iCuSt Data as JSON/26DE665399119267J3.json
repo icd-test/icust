@@ -1,0 +1,140 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26DE665399119267J3",
+      "partyId": "P_26DE665399119267J3",
+      "sequenceNum": 1,
+      "transactionId": "26DE665399119267J3_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-12-21T13:24:17.921Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "T1",
+        "plant": "60",
+        "shipmentId": "26DE665399119267J3",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "2026-11-11T00:00:00.000Z",
+          "grossWeight": 352,
+          "dispatchCountry": "KR",
+          "destinationPlace": "EU-AUSSENGRENZE",
+          "destinationRegion": "07",
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "LKW"
+          },
+          "containerIndicator": "0",
+          "freight": {
+            "frtAmount": 3,
+            "frtEuNational": 100,
+            "frtProRating": "P"
+          },
+          "insurance": {
+            "insAmount": 0.17,
+            "insProRating": "P"
+          },
+          "period": "202611",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "1",
+            "meansOfTransport": "02",
+            "motCountry": "QU"
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "DAM260401-W03-03",
+          "invoiceVersion": "25",
+          "invoiceDate": "2026-11-09T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 352,
+            "netWeight": 352,
+            "invoiceValue": 2336973.6,
+            "invoiceCurrency": "KRW",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.0006715240237719504,
+            "supplier": {
+              "addrNo": "18579094"
+            },
+            "seller": {
+              "addrNo": "18579094"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603120958",
+                  "partDescription": "KONSOLE AUS BLECH FUER FAHRGESTELLRAHMEN VON NUTZFAHRZEUGEN (QUERTRAEGER ODER KNOTENBLECH). NICHT AUS GESENKGESCHMIEDETEM STAHL",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 120,
+                "quantityUom": "ST",
+                "netWeight": 352,
+                "grossWeight": 352,
+                "price": 19474.78,
+                "lineValue": 2336973.6,
+                "countryOfOrigin": "KR",
+                "prefCountryOfOrigin": "KR",
+                "customsProcedure": "FV-ZL",
+                "statisticalCode": "4071",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10471717",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "PLIHQ4H40600",
+                      "docDate": "2026-04-04T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-09T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

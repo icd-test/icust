@@ -1,0 +1,700 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26DE665398857859J1",
+      "partyId": "P_26DE665398857859J1",
+      "sequenceNum": 1,
+      "transactionId": "26DE665398857859J1_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-12-21T13:24:17.921Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "T1",
+        "plant": "60",
+        "shipmentId": "26DE665398857859J1",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "2026-11-02T00:00:00.000Z",
+          "grossWeight": 18599,
+          "dispatchCountry": "CN",
+          "destinationPlace": "EU-AUSSENGRENZE",
+          "destinationRegion": "07",
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "LKW"
+          },
+          "containerIndicator": "0",
+          "freight": {
+            "frtAmount": 3,
+            "frtEuNational": 100,
+            "frtProRating": "P"
+          },
+          "insurance": {
+            "insAmount": 0.17,
+            "insProRating": "P"
+          },
+          "period": "202611",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "1",
+            "meansOfTransport": "02",
+            "motCountry": "QU"
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "10469241-DT-03",
+          "invoiceVersion": "22",
+          "invoiceDate": "2026-10-29T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 4480.5746,
+            "netWeight": 3263.953,
+            "invoiceValue": 76424.81,
+            "invoiceCurrency": "CNY",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.13333511113481514,
+            "supplier": {
+              "addrNo": "15497076"
+            },
+            "seller": {
+              "addrNo": "15497076"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603208111",
+                  "partDescription": "Stabilisator fuer Nutzfahrzeug-Aufhaengesysteme, einschliesslich Federaufhaengungs-Zusammenbauten (ausg. fuer industrielle Montage bestimmter Kraftfahrzeuge der Unterposition 87088020)",
+                  "productGroup": "AV_PKWS",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088055000"
+                  }
+                },
+                "quantity": 77,
+                "quantityUom": "ST",
+                "netWeight": 3263.953,
+                "grossWeight": 4480.5746,
+                "price": 992.53,
+                "lineValue": 76424.81,
+                "countryOfOrigin": "CN",
+                "customsProcedure": "AVB-ZL",
+                "statisticalCode": "5171",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "stockType": "NFZS",
+                "deliveryNote": "10469241",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "10469241-DT-06",
+          "invoiceVersion": "21",
+          "invoiceDate": "2026-10-29T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 4357.9981,
+            "netWeight": 3174.66,
+            "invoiceValue": 96524.1,
+            "invoiceCurrency": "CNY",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.13333511113481514,
+            "supplier": {
+              "addrNo": "15497076"
+            },
+            "seller": {
+              "addrNo": "15497076"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603209811",
+                  "partDescription": "Stabilisator fuer Aufhaengesysteme von Nutzfahrzeugen (aus Federn und Federaufhaengung Zusammenbauten). Kein Stossdaempfer; nicht fuer industrielle Montage bestimmter Kraftfahrzeuge der Unterposition 8708.80.20",
+                  "productGroup": "AV_PKWS",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088055000"
+                  }
+                },
+                "quantity": 90,
+                "quantityUom": "ST",
+                "netWeight": 3174.66,
+                "grossWeight": 4357.9981,
+                "price": 1072.49,
+                "lineValue": 96524.1,
+                "countryOfOrigin": "CN",
+                "customsProcedure": "AVB-ZL",
+                "statisticalCode": "5171",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "stockType": "NFZS",
+                "deliveryNote": "10469241",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "10469241-DT-08",
+          "invoiceVersion": "21",
+          "invoiceDate": "2026-10-29T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 982.781,
+            "netWeight": 715.924,
+            "invoiceValue": 12540.88,
+            "invoiceCurrency": "CNY",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.13333511113481514,
+            "supplier": {
+              "addrNo": "15497076"
+            },
+            "seller": {
+              "addrNo": "15497076"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603231965",
+                  "partDescription": "Drehstabfeder fuer Aufhaengesysteme von Nutzfahrzeugen, einschliesslich Stossdaempfer. Ausgenommen fuer industrielle Montage bestimmter Kraftfahrzeuge der Unterposition 8708 80 20",
+                  "productGroup": "AV_PKWS",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088055000"
+                  }
+                },
+                "quantity": 44,
+                "quantityUom": "ST",
+                "netWeight": 715.924,
+                "grossWeight": 982.781,
+                "price": 285.02,
+                "lineValue": 12540.88,
+                "countryOfOrigin": "CN",
+                "customsProcedure": "AVB-ZL",
+                "statisticalCode": "5171",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "stockType": "NFZS",
+                "deliveryNote": "10469241",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "10469241-DT-10",
+          "invoiceVersion": "21",
+          "invoiceDate": "2026-10-29T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 2725.2829,
+            "netWeight": 1985.28,
+            "invoiceValue": 32264.32,
+            "invoiceCurrency": "CNY",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.13333511113481514,
+            "supplier": {
+              "addrNo": "15497076"
+            },
+            "seller": {
+              "addrNo": "15497076"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603232365",
+                  "partDescription": "Drehstabfeder fuer Aufhaengesysteme von Nutzfahrzeugen, einschliesslich Stossdaempfer. Ausgenommen fuer industrielle Montage bestimmter Kraftfahrzeuge der Unterposition 8708 80 20",
+                  "productGroup": "AV_PKWS",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088055000"
+                  }
+                },
+                "quantity": 88,
+                "quantityUom": "ST",
+                "netWeight": 1985.28,
+                "grossWeight": 2725.2829,
+                "price": 366.64,
+                "lineValue": 32264.32,
+                "countryOfOrigin": "CN",
+                "customsProcedure": "AVB-ZL",
+                "statisticalCode": "5171",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "stockType": "NFZS",
+                "deliveryNote": "10469241",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "10469241-DT-11",
+          "invoiceVersion": "22",
+          "invoiceDate": "2026-10-29T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 1012.3446,
+            "netWeight": 737.46,
+            "invoiceValue": 13178.4,
+            "invoiceCurrency": "CNY",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.13333511113481514,
+            "supplier": {
+              "addrNo": "15497076"
+            },
+            "seller": {
+              "addrNo": "15497076"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603261865",
+                  "partDescription": "Drehstabfeder fuer Nutzfahrzeug-Aufhaengesysteme (Federn/Federaufhaengung hinterer Stossdaempfer). Stabilisatoren und Drehstabfedern, ausgenommen fuer industrielle Montage bestimmter Kraftfahrzeuge Unterpos. 8708 80 20",
+                  "productGroup": "AV_PKWS",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088055000"
+                  }
+                },
+                "quantity": 30,
+                "quantityUom": "ST",
+                "netWeight": 737.46,
+                "grossWeight": 1012.3446,
+                "price": 439.28,
+                "lineValue": 13178.4,
+                "countryOfOrigin": "CN",
+                "customsProcedure": "AVB-ZL",
+                "statisticalCode": "5171",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "stockType": "NFZS",
+                "deliveryNote": "10469241",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "10469241-DT-12",
+          "invoiceVersion": "21",
+          "invoiceDate": "2026-10-29T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 1527.5767,
+            "netWeight": 1112.79,
+            "invoiceValue": 16560.6,
+            "invoiceCurrency": "CNY",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.13333511113481514,
+            "supplier": {
+              "addrNo": "15497076"
+            },
+            "seller": {
+              "addrNo": "15497076"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603262165",
+                  "partDescription": "Drehstab als Stabilisator oder Drehstabfeder fuer Aufhaengesysteme von Nutzfahrzeugen (ausgenommen fuer die industrielle Montage bestimmter Kraftfahrzeuge der Unterposition 8708 80 20)",
+                  "productGroup": "AV_PKWS",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088055000"
+                  }
+                },
+                "quantity": 30,
+                "quantityUom": "ST",
+                "netWeight": 1112.79,
+                "grossWeight": 1527.5767,
+                "price": 552.02,
+                "lineValue": 16560.6,
+                "countryOfOrigin": "CN",
+                "customsProcedure": "AVB-ZL",
+                "statisticalCode": "5171",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "stockType": "NFZS",
+                "deliveryNote": "10469241",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "10469241-DT-13",
+          "invoiceVersion": "21",
+          "invoiceDate": "2026-10-29T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 1258.1206,
+            "netWeight": 916.5,
+            "invoiceValue": 14344.5,
+            "invoiceCurrency": "CNY",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.13333511113481514,
+            "supplier": {
+              "addrNo": "15497076"
+            },
+            "seller": {
+              "addrNo": "15497076"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603262265",
+                  "partDescription": "Drehstab als Stabilisator oder Drehstabfeder fuer Aufhaengesysteme von Nutzfahrzeugen (ausgenommen fuer die industrielle Montage bestimmter Kraftfahrzeuge der Unterposition 8708 80 20)",
+                  "productGroup": "AV_PKWS",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088055000"
+                  }
+                },
+                "quantity": 30,
+                "quantityUom": "ST",
+                "netWeight": 916.5,
+                "grossWeight": 1258.1206,
+                "price": 478.15,
+                "lineValue": 14344.5,
+                "countryOfOrigin": "CN",
+                "customsProcedure": "AVB-ZL",
+                "statisticalCode": "5171",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "stockType": "NFZS",
+                "deliveryNote": "10469241",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "10469241-DT-20",
+          "invoiceVersion": "21",
+          "invoiceDate": "2026-10-29T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 1053.1698,
+            "netWeight": 767.2,
+            "invoiceValue": 24816.4,
+            "invoiceCurrency": "CNY",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.13333511113481514,
+            "supplier": {
+              "addrNo": "15497076"
+            },
+            "seller": {
+              "addrNo": "15497076"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603101839",
+                  "partDescription": "Stabilisator fuer Aufhaengesysteme von Nutzfahrzeugen im Fahrgestellrahmen-Zusammenbau (ausg. fuer industrielle Montage von Kraftfahrzeugen der Unterpos. 8708 80 20)",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088055000"
+                  }
+                },
+                "quantity": 70,
+                "quantityUom": "ST",
+                "netWeight": 767.2,
+                "grossWeight": 1053.1698,
+                "price": 354.52,
+                "lineValue": 24816.4,
+                "countryOfOrigin": "CN",
+                "customsProcedure": "FV-ZL",
+                "statisticalCode": "4071",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "deliveryNote": "10469241",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "10469241-DT-21",
+          "invoiceVersion": "21",
+          "invoiceDate": "2026-10-29T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 1201.1517,
+            "netWeight": 875,
+            "invoiceValue": 30321.9,
+            "invoiceCurrency": "CNY",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "WÖRTH",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.13333511113481514,
+            "supplier": {
+              "addrNo": "15497076"
+            },
+            "seller": {
+              "addrNo": "15497076"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603101939",
+                  "partDescription": "Stabilisator fuer Aufhaengesysteme von Nutzfahrzeugen im Fahrgestellrahmen-Zusammenbau (ausg. fuer industrielle Montage von Kraftfahrzeugen der Unterpos. 8708 80 20)",
+                  "productCategory": "1",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088055000"
+                  }
+                },
+                "quantity": 70,
+                "quantityUom": "ST",
+                "netWeight": 875,
+                "grossWeight": 1201.1517,
+                "price": 433.17,
+                "lineValue": 30321.9,
+                "countryOfOrigin": "CN",
+                "customsProcedure": "FV-ZL",
+                "statisticalCode": "4071",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "deliveryNote": "10469241",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
