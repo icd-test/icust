@@ -1,0 +1,408 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26DE531096823549J0",
+      "partyId": "P_26DE531096823549J0",
+      "sequenceNum": 1,
+      "transactionId": "26DE531096823549J0_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-07-14T05:00:04.139Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "T1",
+        "plant": "69",
+        "shipmentId": "26DE531096823549J0",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "2026-08-20T00:00:00.000Z",
+          "grossWeight": 14693.15,
+          "dispatchCountry": "MX",
+          "destinationPlace": "EU-AUSSENGRENZE",
+          "destinationRegion": "06",
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "LKW"
+          },
+          "containerIndicator": "1",
+          "container": {
+            "containerNumber": "HAMU3869590"
+          },
+          "freight": {
+            "frtAmount": 3,
+            "frtEuNational": 100,
+            "frtProRating": "P"
+          },
+          "insurance": {
+            "insAmount": 0.17,
+            "insProRating": "P"
+          },
+          "period": "202608",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "1",
+            "meansOfTransport": "02",
+            "motCountry": "QU",
+            "motVehicle": "HOL-NH 732 / HOL-HL 623"
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "84141596",
+          "invoiceVersion": "17",
+          "invoiceDate": "2026-06-30T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 14693.15,
+            "netWeight": 12718.592,
+            "invoiceValue": 254370.56,
+            "invoiceCurrency": "USD",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "KASSEL",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.876577840112202,
+            "supplier": {
+              "addrNo": "15438872A"
+            },
+            "seller": {
+              "addrNo": "15438872"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A4634234100",
+                  "partDescription": "Teil fuer Scheibenbremsen von Nutzfahrzeugen: Faustsattel links fuer Hinterradbremsen. Nicht fuer industrielle Montage bestimmter Kraftfahrzeuge der Unterposition 8708.30.10, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87083091900"
+                  }
+                },
+                "quantity": 384,
+                "quantityUom": "ST",
+                "netWeight": 2285.184,
+                "grossWeight": 2639.9582,
+                "price": 129.02,
+                "lineValue": 49543.68,
+                "countryOfOrigin": "MX",
+                "prefCountryOfOrigin": "MX",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-06-30T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "BL QRO100778151",
+                      "docDate": "2026-07-15T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 2,
+                "item": {
+                  "partNumber": "A4634234200",
+                  "partDescription": "Teil fuer Scheibenbremsen als Faustsattel (rechts BS370X32) fuer Hinterradbremsen von Nutzfahrzeugen. Nicht fuer industrielle Montage bestimmter Kraftfahrzeuge Unterpos. 8708 30 10, andere",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87083091900"
+                  }
+                },
+                "quantity": 384,
+                "quantityUom": "ST",
+                "netWeight": 2284.8,
+                "grossWeight": 2639.5146,
+                "price": 129.86,
+                "lineValue": 49866.24,
+                "countryOfOrigin": "MX",
+                "prefCountryOfOrigin": "MX",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-06-30T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "BL QRO100778151",
+                      "docDate": "2026-07-15T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 3,
+                "item": {
+                  "partNumber": "A4654230197",
+                  "partDescription": "TEIL FUER SCHEIBENBREMSEN ALS FAUSTSATTEL MIT BELAG LINKS FUER HINTERRADBREMSEN VON NUTZFAHRZEUGEN. KEIN TEIL FUER INDUSTRIELLE MONTAGE BESTIMMTER KRAFTFAHRZEUGE DER UNTERPOS. 8708 30 10, ANDERE ALS OBEN GENANNT",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87083091900"
+                  }
+                },
+                "quantity": 320,
+                "quantityUom": "ST",
+                "netWeight": 1686.08,
+                "grossWeight": 1947.8435,
+                "price": 78.94,
+                "lineValue": 25260.8,
+                "countryOfOrigin": "MX",
+                "prefCountryOfOrigin": "MX",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "BL QRO100778151",
+                      "docDate": "2026-07-15T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-06-30T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 4,
+                "item": {
+                  "partNumber": "A4654230297",
+                  "partDescription": "TEIL FUER SCHEIBENBREMSEN ALS FAUSTSATTEL MIT BREMSBELAG FUER HINTERRADBREMSEN VON NUTZFAHRZEUGEN. NICHT FUER DIE INDUSTRIELLE MONTAGE VON BESTIMMTEN KRAFTFAHRZEUGEN DER UNTERPOSITION 87083010; ANDERE ALS OBEN GENANNT",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87083091900"
+                  }
+                },
+                "quantity": 576,
+                "quantityUom": "ST",
+                "netWeight": 3034.944,
+                "grossWeight": 3506.1182,
+                "price": 79.78,
+                "lineValue": 45953.28,
+                "countryOfOrigin": "MX",
+                "prefCountryOfOrigin": "MX",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-06-30T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "BL QRO100778151",
+                      "docDate": "2026-07-15T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 5,
+                "item": {
+                  "partNumber": "A4654230397",
+                  "partDescription": "TEIL FUER SCHEIBENBREMSEN ALS FAUSTSATTEL MIT BELAG LINKS FUER HINTERRADBREMSEN VON NUTZFAHRZEUGEN. KEIN TEIL FUER INDUSTRIELLE MONTAGE BESTIMMTER KRAFTFAHRZEUGE DER UNTERPOS. 8708 30 10, ANDERE ALS OBEN GENANNT",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87083091900"
+                  }
+                },
+                "quantity": 384,
+                "quantityUom": "ST",
+                "netWeight": 2285.184,
+                "grossWeight": 2639.9582,
+                "price": 145.08,
+                "lineValue": 55710.72,
+                "countryOfOrigin": "MX",
+                "prefCountryOfOrigin": "MX",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "documents": {
+                  "document": [
+                    {
+                      "docDate": "2026-06-30T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "BL QRO100778151",
+                      "docDate": "2026-07-15T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 6,
+                "item": {
+                  "partNumber": "A4654230497",
+                  "partDescription": "TEIL FUER SCHEIBENBREMSEN ALS FAUSTSATTEL MIT BREMSBELAG FUER HINTERRADBREMSEN VON NUTZFAHRZEUGEN. NICHT FUER DIE INDUSTRIELLE MONTAGE VON BESTIMMTEN KRAFTFAHRZEUGEN DER UNTERPOSITION 87083010; ANDERE ALS OBEN GENANNT",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87083091900"
+                  }
+                },
+                "quantity": 192,
+                "quantityUom": "ST",
+                "netWeight": 1142.4,
+                "grossWeight": 1319.7573,
+                "price": 146.02,
+                "lineValue": 28035.84,
+                "countryOfOrigin": "MX",
+                "prefCountryOfOrigin": "MX",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "BL QRO100778151",
+                      "docDate": "2026-07-15T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-06-30T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
