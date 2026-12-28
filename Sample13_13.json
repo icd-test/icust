@@ -1,0 +1,223 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26DE345496715415J6",
+      "partyId": "P_26DE345496715415J6",
+      "sequenceNum": 1,
+      "transactionId": "26DE345496715415J6_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-07-14T05:00:04.139Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "T1",
+        "plant": "69",
+        "shipmentId": "26DE345496715415J6",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "2026-08-13T00:00:00.000Z",
+          "grossWeight": 13168,
+          "dispatchCountry": "KR",
+          "destinationPlace": "EU-AUSSENGRENZE",
+          "destinationRegion": "06",
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "LKW"
+          },
+          "containerIndicator": "0",
+          "freight": {
+            "frtAmount": 3,
+            "frtEuNational": 100,
+            "frtProRating": "P"
+          },
+          "insurance": {
+            "insAmount": 0.17,
+            "insProRating": "P"
+          },
+          "period": "202608",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "1",
+            "meansOfTransport": "02",
+            "motCountry": "QU",
+            "motVehicle": "KS-S-4658"
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "20260544/DAM260506-K01",
+          "invoiceVersion": "20",
+          "invoiceDate": "2026-08-13T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 8086.3708,
+            "netWeight": 7048.8,
+            "invoiceValue": 28484121.6,
+            "invoiceCurrency": "KRW",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "KASSEL",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.000592143440827106,
+            "supplier": {
+              "addrNo": "18579094"
+            },
+            "seller": {
+              "addrNo": "18579094"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A7753510211",
+                  "partDescription": "Lagerdeckel links fuer Hinterachsbruecke von NFZ-Triebachsen mit Differential. Kein Teil f. industrielle Montage Upos.87085020; nicht f. nichtantr. Achsen; nicht aus gesenkgeschm. Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87085099900"
+                  }
+                },
+                "quantity": 2640,
+                "quantityUom": "ST",
+                "netWeight": 7048.8,
+                "grossWeight": 8086.3708,
+                "price": 10789.44,
+                "lineValue": 28484121.6,
+                "countryOfOrigin": "KR",
+                "prefCountryOfOrigin": "KR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "BL PLIHQ4H60062",
+                      "docDate": "2026-05-17T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-08-13T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "20260545/DAM260506-K02/519-K02",
+          "invoiceVersion": "15",
+          "invoiceDate": "2026-08-13T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 5081.6292,
+            "netWeight": 4429.6,
+            "invoiceValue": 22878660,
+            "invoiceCurrency": "KRW",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "KASSEL",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 0.000592143440827106,
+            "supplier": {
+              "addrNo": "18579094"
+            },
+            "seller": {
+              "addrNo": "18579094"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A7753510311",
+                  "partDescription": "Lagerdeckel rechts fuer Hinterachsbruecke von Triebachsen mit Differential fuer NFZ. Kein Teil f. ind. Montage KF Upos. 8708.50.20; nicht f. nichtangetr. Achsen; nicht aus gesenkgeschm. Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87085099900"
+                  }
+                },
+                "quantity": 2800,
+                "quantityUom": "ST",
+                "netWeight": 4429.6,
+                "grossWeight": 5081.6292,
+                "price": 8170.95,
+                "lineValue": 22878660,
+                "countryOfOrigin": "KR",
+                "prefCountryOfOrigin": "KR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "BL PLIHQ4H60063 + PLIHQ4H64465",
+                      "docDate": "2026-05-17T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-08-13T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

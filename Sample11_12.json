@@ -1,0 +1,1887 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26TR061000021551K7",
+      "partyId": "P_26TR061000021551K7",
+      "sequenceNum": 1,
+      "transactionId": "26TR061000021551K7_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-12-21T13:24:17.921Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "T1",
+        "plant": "60",
+        "shipmentId": "26TR061000021551K7",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "2026-11-06T00:00:00.000Z",
+          "grossWeight": 23658.75,
+          "dispatchCountry": "TR",
+          "destinationPlace": "EU-AUSSENGRENZE",
+          "destinationRegion": "07",
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "lkw"
+          },
+          "containerIndicator": "0",
+          "freight": {
+            "frtAmount": 4.2,
+            "frtInternational": 100,
+            "frtProRating": "P"
+          },
+          "insurance": {
+            "insAmount": 0.17,
+            "insProRating": "P"
+          },
+          "period": "202611",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "3",
+            "meansOfTransport": "01",
+            "motCountry": "TR",
+            "motVehicle": "34MJF387"
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "CEA2026000002045",
+          "invoiceVersion": "17",
+          "invoiceDate": "2026-10-27T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 1727.7541,
+            "netWeight": 1205.53,
+            "invoiceValue": 3658.69,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "ISTANBUL",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "12800280"
+            },
+            "seller": {
+              "addrNo": "12800280"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9606803331",
+                  "partDescription": "Teil fuer industrielle Montage von Karosserien fuer Nutzfahrzeuge: Konsole fuer Verkleidungszusammenbauten (andere als oben genannt)",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87082990990"
+                  }
+                },
+                "quantity": 249,
+                "quantityUom": "ST",
+                "netWeight": 467.62,
+                "grossWeight": 670.1885,
+                "price": 8.05,
+                "lineValue": 2004.5,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187097",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 2,
+                "item": {
+                  "partNumber": "A9604612240      7284",
+                  "partDescription": "Lenkungsbock aus duktilen Gusseisen fuer Lenkgehaeuse von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 56,
+                "quantityUom": "ST",
+                "netWeight": 737.91,
+                "grossWeight": 1057.5656,
+                "price": 29.54,
+                "lineValue": 1654.19,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187097",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "CEA2026000002044",
+          "invoiceVersion": "16",
+          "invoiceDate": "2026-10-27T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 173.6167,
+            "netWeight": 121.14,
+            "invoiceValue": 2866.08,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "ISTANBUL",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "12800280"
+            },
+            "seller": {
+              "addrNo": "12800280"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9416600940",
+                  "partDescription": "Linksseitiger Zusammenbau fuer Sitzkastenverriegelung als Karosserieteil fuer die industrielle Montage von Karosserien fuer Nutzfahrzeuge. Keine Stossstangen und Teile davon, keine Sicherheitsgurte, keine Scheiben",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87082990990"
+                  }
+                },
+                "quantity": 32,
+                "quantityUom": "ST",
+                "netWeight": 111.14,
+                "grossWeight": 159.2848,
+                "price": 68.24,
+                "lineValue": 2183.68,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187223",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 2,
+                "item": {
+                  "partNumber": "A9416601040",
+                  "partDescription": "Karosserieteil fuer industrielle Montage von Karosserien fuer Nutzfahrzeuge als Sitzkastenverstaerkung rechts (zur Verstaerkung der Sitzmontagepunkte). Keine Stossstange oder Teile davon, kein Sicherheitsgurt, keine Scheibe",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87082990990"
+                  }
+                },
+                "quantity": 10,
+                "quantityUom": "ST",
+                "netWeight": 10,
+                "grossWeight": 14.3319,
+                "price": 68.24,
+                "lineValue": 682.4,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187223",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "CEA2026000002043",
+          "invoiceVersion": "16",
+          "invoiceDate": "2026-10-27T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 502.1899,
+            "netWeight": 350.4,
+            "invoiceValue": 2722.56,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "ISTANBUL",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "12800280"
+            },
+            "seller": {
+              "addrNo": "12800280"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603400655",
+                  "partDescription": "Verbindungsleiste fuer Zusammenbauten alternativer Antriebe und Energieumwandlung im Fahrgestell von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 48,
+                "quantityUom": "ST",
+                "netWeight": 350.4,
+                "grossWeight": 502.1899,
+                "price": 56.72,
+                "lineValue": 2722.56,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187099",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "CEA2026000002042",
+          "invoiceVersion": "16",
+          "invoiceDate": "2026-10-27T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 3051.6925,
+            "netWeight": 2129.3,
+            "invoiceValue": 11081.21,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "ISTANBUL",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "12800280"
+            },
+            "seller": {
+              "addrNo": "12800280"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9603235611",
+                  "partDescription": "Stabilisatorlasche fuer Allradantrieb von Nutzfahrzeugen (Befestigungsteil Aufhaengung). Kein Stossdaempfer, Stabilisator oder Drehstabfeder; nicht aus gesenkgeschmiedetem Stahl; andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088099900"
+                  }
+                },
+                "quantity": 60,
+                "quantityUom": "ST",
+                "netWeight": 282.84,
+                "grossWeight": 405.3636,
+                "price": 19.14,
+                "lineValue": 1148.41,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187096",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 2,
+                "item": {
+                  "partNumber": "A9603233463",
+                  "partDescription": "Lagerbock fuer Stabilisator als Teil des Aufhaengesystems fuer Nutzfahrzeuge, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088099900"
+                  }
+                },
+                "quantity": 400,
+                "quantityUom": "ST",
+                "netWeight": 503.2,
+                "grossWeight": 721.1815,
+                "price": 4.71,
+                "lineValue": 1883.86,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187096",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 3,
+                "item": {
+                  "partNumber": "A9603233563",
+                  "partDescription": "Lagerbock fuer Stabilisator Nutzfahrzeug. Kein Stossdaempfer, Stabilisator, Drehstabfeder. Nicht industrielle Montage Kraftfahrzeuge 8708.80.20. Nicht aus gesenkgeschmiedetem Stahl, andere.",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088099900"
+                  }
+                },
+                "quantity": 315,
+                "quantityUom": "ST",
+                "netWeight": 445.1,
+                "grossWeight": 637.9131,
+                "price": 5.09,
+                "lineValue": 1602.36,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187096",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 4,
+                "item": {
+                  "partNumber": "A9606809314",
+                  "partDescription": "Karosserieteil als Halterung fuer Elektro-Feststellbremse links Langlaeufer fuer Nutzfahrzeug-Verkleidungszusammenbauten (industrielle Montage). Keine Stossstangen, Sicherheitsgurte, Scheiben; nicht f. KF Unterpos. 8708 29 10, andere",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87082990990"
+                  }
+                },
+                "quantity": 40,
+                "quantityUom": "ST",
+                "netWeight": 57.64,
+                "grossWeight": 82.6091,
+                "price": 7.21,
+                "lineValue": 288.4,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187096",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 5,
+                "item": {
+                  "partNumber": "A9607513818",
+                  "partDescription": "Ziergitter Mittelteil fuer vordere Aussenklappe als Karosseriebauteil fuer industrielle Montage von Nutzfahrzeugkarosserien. Keine Stossstange oder Teile davon, kein Sicherheitsgurt, keine Frontscheibe, Heckscheibe oder andere Scheibe",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87082990990"
+                  }
+                },
+                "quantity": 752,
+                "quantityUom": "ST",
+                "netWeight": 364.72,
+                "grossWeight": 522.7132,
+                "price": 4.03,
+                "lineValue": 3031.07,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187096",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 6,
+                "item": {
+                  "partNumber": "A9614920716      7284",
+                  "partDescription": "Konsole zur Aufhaengung von Abgasleitungen im Fahrgestell von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 130,
+                "quantityUom": "ST",
+                "netWeight": 475.8,
+                "grossWeight": 681.912,
+                "price": 24.05,
+                "lineValue": 3127.11,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187096",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "CEA2026000002041",
+          "invoiceVersion": "16",
+          "invoiceDate": "2026-10-27T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 848.1621,
+            "netWeight": 591.8,
+            "invoiceValue": 2085.6,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "ISTANBUL",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "12800280"
+            },
+            "seller": {
+              "addrNo": "12800280"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9606807955",
+                  "partDescription": "Traeger fuer Verkleidungszusammenbauten, Karosserieteil, industrielle Montage Nutzfahrzeugkarosserien. Keine Stosstangen/Teile davon, Sicherheitsgurte, Scheiben (Front/Heck/andere), Teile fuer Montage bestimmter Kraftfahrzeuge UP 87082910.",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87082990990"
+                  }
+                },
+                "quantity": 220,
+                "quantityUom": "ST",
+                "netWeight": 591.8,
+                "grossWeight": 848.1621,
+                "price": 9.48,
+                "lineValue": 2085.6,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187098",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "CEA2026000002040",
+          "invoiceVersion": "16",
+          "invoiceDate": "2026-10-27T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 17355.3347,
+            "netWeight": 12109.58,
+            "invoiceValue": 40124.86,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "ISTANBUL",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "12800280"
+            },
+            "seller": {
+              "addrNo": "12800280"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615200345",
+                  "partDescription": "Halteer links als Zusammenbau fuer Fahrgestellanbauteile von Nutzfahrzeugen. Kein Teil aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 80,
+                "quantityUom": "ST",
+                "netWeight": 105.52,
+                "grossWeight": 151.2303,
+                "price": 6.74,
+                "lineValue": 539.58,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187095",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 2,
+                "item": {
+                  "partNumber": "A9615200845",
+                  "partDescription": "Halter rechts als Zusammenbau fuer Fahrgestellanbauteile von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 54,
+                "quantityUom": "ST",
+                "netWeight": 80.46,
+                "grossWeight": 115.3145,
+                "price": 7.13,
+                "lineValue": 385.17,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187095",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 3,
+                "item": {
+                  "partNumber": "A9604753603",
+                  "partDescription": "Konsole zur Befestigung von Kraftstoffbehaeltern am Fahrgestell von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 131,
+                "quantityUom": "ST",
+                "netWeight": 254.14,
+                "grossWeight": 364.231,
+                "price": 3.8,
+                "lineValue": 498.25,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187095",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 4,
+                "item": {
+                  "partNumber": "A9603222628      7284",
+                  "partDescription": "Unterlage als Metallplatte fuer Federblatt der Vorderfeder fuer Nutzfahrzeug (Federlagerung und Hoeherlegung zwischen Feder und Achse). Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 280,
+                "quantityUom": "ST",
+                "netWeight": 890.4,
+                "grossWeight": 1276.1128,
+                "price": 7.65,
+                "lineValue": 2141.99,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187095",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 5,
+                "item": {
+                  "partNumber": "A9603222728      7284",
+                  "partDescription": "Rechte Unterlage fuer Federblatt der Vorderfeder zur Federaufhaengung von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt.",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 280,
+                "quantityUom": "ST",
+                "netWeight": 890.4,
+                "grossWeight": 1276.1128,
+                "price": 7.65,
+                "lineValue": 2141.99,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187095",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 6,
+                "item": {
+                  "partNumber": "A9615200545",
+                  "partDescription": "Halter links fuer Zusammenbauten von Fahrgestellanbauteilen fuer Nutzfahrzeuge. Kein aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 18,
+                "quantityUom": "ST",
+                "netWeight": 23.71,
+                "grossWeight": 33.9809,
+                "price": 8.57,
+                "lineValue": 154.18,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187095",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 7,
+                "item": {
+                  "partNumber": "A9615200745",
+                  "partDescription": "Halter links fuer Zusammenbauten von Fahrgestellanbauteilen fuer Nutzfahrzeuge. Kein aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 54,
+                "quantityUom": "ST",
+                "netWeight": 82.62,
+                "grossWeight": 118.4102,
+                "price": 6.95,
+                "lineValue": 375.28,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187095",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 8,
+                "item": {
+                  "partNumber": "A9444230620",
+                  "partDescription": "Abdeckblech fuer Bremsscheibe links von Scheibenbremsen fuer Nutzfahrzeuge. Nicht fuer industrielle Montage bestimmter Kraftfahrzeuge der Unterposition 87083010, andere als oben genannt.",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87083091900"
+                  }
+                },
+                "quantity": 100,
+                "quantityUom": "ST",
+                "netWeight": 119,
+                "grossWeight": 170.5497,
+                "price": 8.1,
+                "lineValue": 810.25,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187095",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 9,
+                "item": {
+                  "partNumber": "A9444230720",
+                  "partDescription": "Teil fuer Scheibenbremsen als Abdeckblech fuer Bremsscheibe hinten rechts von Nutzfahrzeugen. Kein Teil fuer die industrielle Montage von bestimmten Kraftfahrzeugen der Unterposition 8708 30 10, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87083091900"
+                  }
+                },
+                "quantity": 100,
+                "quantityUom": "ST",
+                "netWeight": 119,
+                "grossWeight": 170.5497,
+                "price": 8.11,
+                "lineValue": 811.33,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187095",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 10,
+                "item": {
+                  "partNumber": "A9603123435      7284",
+                  "partDescription": "QUERTRAEGER ALS SCHLUSSQUERTRAEGER ZUM ABSCHLUSS DES FAHRGESTELLRAHMENS FUER NUTZFAHRZEUGE. NICHT AUS GESENKGESCHMIEDETEM STAHL",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 40,
+                "quantityUom": "ST",
+                "netWeight": 1212.08,
+                "grossWeight": 1737.1415,
+                "price": 42.12,
+                "lineValue": 1684.71,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187095",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 11,
+                "item": {
+                  "partNumber": "A9603124035      7284",
+                  "partDescription": "Quertraeger als Schlussquertraeger zum Abschluss des Fahrgestellrahmens fuer Nutzfahrzeuge. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 32,
+                "quantityUom": "ST",
+                "netWeight": 1010.78,
+                "grossWeight": 1448.6403,
+                "price": 35.95,
+                "lineValue": 1150.55,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187095",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 12,
+                "item": {
+                  "partNumber": "A9603123535      7284",
+                  "partDescription": "QUERTRAEGER ALS SCHLUSSQUERTRAEGER ZUM ABSCHLUSS DES FAHRGESTELLRAHMENS FUER NUTZFAHRZEUGE. NICHT AUS GESENKGESCHMIEDETEM STAHL",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 24,
+                "quantityUom": "ST",
+                "netWeight": 650.11,
+                "grossWeight": 931.7315,
+                "price": 37.2,
+                "lineValue": 892.91,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187095",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 13,
+                "item": {
+                  "partNumber": "A9614921516",
+                  "partDescription": "Konsole zur Aufhaengung von Abgasleitungen im Fahrgestell von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 24,
+                "quantityUom": "ST",
+                "netWeight": 296.86,
+                "grossWeight": 425.4569,
+                "price": 53.15,
+                "lineValue": 1275.62,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187095",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 14,
+                "item": {
+                  "partNumber": "A9614920516      7284",
+                  "partDescription": "Konsole zur Aufhaengung von Abgasleitungen im Fahrgestell von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 320,
+                "quantityUom": "ST",
+                "netWeight": 1217.28,
+                "grossWeight": 1744.5941,
+                "price": 15.75,
+                "lineValue": 5040.78,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187095",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 15,
+                "item": {
+                  "partNumber": "A9605216233      7284",
+                  "partDescription": "Konsole fuer Vorderkotfluegel als Fahrgestellanbauteil von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 200,
+                "quantityUom": "ST",
+                "netWeight": 740,
+                "grossWeight": 1060.561,
+                "price": 21.44,
+                "lineValue": 4288.28,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187095",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 16,
+                "item": {
+                  "partNumber": "A9614920416      7284",
+                  "partDescription": "Konsole zur Aufhaengung von Abgasleitungen im Fahrgestell von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 720,
+                "quantityUom": "ST",
+                "netWeight": 3255.12,
+                "grossWeight": 4665.207,
+                "price": 18.07,
+                "lineValue": 13009.66,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187095",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 17,
+                "item": {
+                  "partNumber": "A3753250301",
+                  "partDescription": "Bock (Halter) fuer Hinterfederblatt im Aufhaengesystem fuer Nutzfahrzeug. Kein Stossdaempfer, Stabilisator oder Drehstabfeder; nicht aus gesenkgeschmiedetem Stahl; nicht fuer industrielle Montage gem. 8708 80 20, andere",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088099900"
+                  }
+                },
+                "quantity": 100,
+                "quantityUom": "ST",
+                "netWeight": 706.1,
+                "grossWeight": 1011.9758,
+                "price": 30.45,
+                "lineValue": 3044.9,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187095",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 18,
+                "item": {
+                  "partNumber": "A3753251409",
+                  "partDescription": "Teil von Aufhaengungssystemen fuer Nutzfahrzeuge als Mittellagerbock fuer Schwinghebel der Hinterfeder (Blattfeder). Andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87088099900"
+                  }
+                },
+                "quantity": 24,
+                "quantityUom": "ST",
+                "netWeight": 456,
+                "grossWeight": 653.5347,
+                "price": 78.31,
+                "lineValue": 1879.43,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "deliveryNote": "0090187095",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR 349401549",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "0994402",
+                      "docDate": "2026-10-27T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

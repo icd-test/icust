@@ -1,0 +1,382 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26RS011029C9G88WJ5",
+      "partyId": "P_26RS011029C9G88WJ5",
+      "sequenceNum": 1,
+      "transactionId": "26RS011029C9G88WJ5_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-07-14T05:00:04.139Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "T1",
+        "plant": "69",
+        "shipmentId": "26RS011029C9G88WJ5",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "2026-08-20T00:00:00.000Z",
+          "grossWeight": 22208.1,
+          "dispatchCountry": "XS",
+          "destinationPlace": "EU-AUSSENGRENZE",
+          "destinationRegion": "06",
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "LKW"
+          },
+          "containerIndicator": "0",
+          "freight": {
+            "frtAmount": 3,
+            "frtEuNational": 100,
+            "frtProRating": "P"
+          },
+          "insurance": {
+            "insAmount": 0.17,
+            "insProRating": "P"
+          },
+          "period": "202608",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "3",
+            "meansOfTransport": "01",
+            "motCountry": "XS",
+            "motVehicle": "NS556LF"
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "990156929 PROFORMA",
+          "invoiceVersion": "22",
+          "invoiceDate": "2026-08-17T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "P",
+            "grossWeight": 728.0016,
+            "netWeight": 728,
+            "invoiceValue": 3084,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "KASSEL",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15282734"
+            },
+            "seller": {
+              "addrNo": "15282734"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "T5200015",
+                  "partDescription": "STAPELFAEHIGES TRANSPORTGESTELL AUS STAHL FUER LADEGUT ELEKTROMOTOREN EATS VS30 VON NUTZFAHRZEUGEN. KEIN WARENBEHAELTER (CONTAINER) SPEZIELL FUER BEFOERDERUNGSARTEN",
+                  "productCategory": "2",
+                  "usageType": "U",
+                  "tariffCode": {
+                    "hsCode": "73269040000"
+                  }
+                },
+                "quantity": 4,
+                "quantityUom": "ST",
+                "netWeight": 728,
+                "grossWeight": 728.0016,
+                "price": 771,
+                "lineValue": 3084,
+                "countryOfOrigin": "DE",
+                "customsProcedure": "RW-TM",
+                "statisticalCode": "4010",
+                "transactionType": "69",
+                "prefRequestCode": "100",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "-",
+                      "docType": "Y237",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "RWV VOM 20.05.1997",
+                      "docDate": "1997-05-20T00:00:00.000Z",
+                      "docType": "9DCA",
+                      "docValidFrom": "2021-12-01T00:00:00.000Z",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y824",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "990156922 PROFORMA",
+          "invoiceVersion": "20",
+          "invoiceDate": "2026-08-17T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "P",
+            "grossWeight": 0.05,
+            "netWeight": 0.05,
+            "invoiceValue": 0.1,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "KASSEL",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15282734"
+            },
+            "seller": {
+              "addrNo": "15282734"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "*69-DMC LABEL",
+                  "partDescription": "DMC CODE LABEL",
+                  "productCategory": "1",
+                  "usageType": "U",
+                  "tariffCode": {
+                    "hsCode": "39199080990"
+                  }
+                },
+                "quantity": 1,
+                "quantityUom": "ST",
+                "netWeight": 0.05,
+                "grossWeight": 0.05,
+                "price": 0.1,
+                "lineValue": 0.1,
+                "countryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "100",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "4141914223",
+          "invoiceVersion": "24",
+          "invoiceDate": "2026-08-17T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 2048.0046,
+            "netWeight": 2048,
+            "invoiceValue": 42483.04,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "KASSEL",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15282734"
+            },
+            "seller": {
+              "addrNo": "15282734"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9073409900",
+                  "partDescription": "ELEKTROANTRIEB FUER NUTZFAHRZEUG MIT EINER LEISTUNG VON NICHT MEHR ALS 315 KW, MIT WECHSELSTROM- ODER GLEICHSTROMMOTOR MIT GETRIEBE SOWIE UEBER KABEL ANGESCHLOSSENER LEISTUNGSELEKTRONIK, 400 V",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "85015350100"
+                  }
+                },
+                "quantity": 16,
+                "quantityUom": "ST",
+                "netWeight": 2048,
+                "grossWeight": 2048.0046,
+                "reportingQuantity": 16,
+                "reportingQuantityUom": "NAR",
+                "price": 2655.19,
+                "lineValue": 42483.04,
+                "countryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "110"
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "990156931 PROFORMA",
+          "invoiceVersion": "20",
+          "invoiceDate": "2026-08-17T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "P",
+            "grossWeight": 5096.0115,
+            "netWeight": 5096,
+            "invoiceValue": 21588,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "KASSEL",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15282734"
+            },
+            "seller": {
+              "addrNo": "15282734"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "T5200015",
+                  "partDescription": "STAPELFAEHIGES TRANSPORTGESTELL AUS STAHL FUER LADEGUT ELEKTROMOTOREN EATS VS30 VON NUTZFAHRZEUGEN. KEIN WARENBEHAELTER (CONTAINER) SPEZIELL FUER BEFOERDERUNGSARTEN",
+                  "productCategory": "2",
+                  "usageType": "U",
+                  "tariffCode": {
+                    "hsCode": "73269040000"
+                  }
+                },
+                "quantity": 28,
+                "quantityUom": "ST",
+                "netWeight": 5096,
+                "grossWeight": 5096.0115,
+                "price": 771,
+                "lineValue": 21588,
+                "countryOfOrigin": "DE",
+                "customsProcedure": "RW-TM",
+                "statisticalCode": "4010",
+                "transactionType": "69",
+                "prefRequestCode": "100",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "RWV VOM 20.05.1997",
+                      "docDate": "1997-05-20T00:00:00.000Z",
+                      "docType": "9DCA",
+                      "docValidFrom": "2021-12-01T00:00:00.000Z",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y824",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "-",
+                      "docType": "Y237",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "4141914221",
+          "invoiceVersion": "20",
+          "invoiceDate": "2026-08-17T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 14336.0323,
+            "netWeight": 14336,
+            "invoiceValue": 297381.28,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "DAP",
+              "desc": "KASSEL",
+              "calculationOfFreightCosts": "-EU",
+              "code2": "3"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15282734"
+            },
+            "seller": {
+              "addrNo": "15282734"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9073409900",
+                  "partDescription": "ELEKTROANTRIEB FUER NUTZFAHRZEUG MIT EINER LEISTUNG VON NICHT MEHR ALS 315 KW, MIT WECHSELSTROM- ODER GLEICHSTROMMOTOR MIT GETRIEBE SOWIE UEBER KABEL ANGESCHLOSSENER LEISTUNGSELEKTRONIK, 400 V",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "85015350100"
+                  }
+                },
+                "quantity": 112,
+                "quantityUom": "ST",
+                "netWeight": 14336,
+                "grossWeight": 14336.0323,
+                "reportingQuantity": 112,
+                "reportingQuantityUom": "NAR",
+                "price": 2655.19,
+                "lineValue": 297381.28,
+                "countryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "110"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

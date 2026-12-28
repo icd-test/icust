@@ -1,0 +1,814 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26DE720296686792J9",
+      "partyId": "P_26DE720296686792J9",
+      "sequenceNum": 1,
+      "transactionId": "26DE720296686792J9_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-07-14T05:00:04.139Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "T1",
+        "plant": "69",
+        "shipmentId": "26DE720296686792J9",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "2026-08-14T00:00:00.000Z",
+          "grossWeight": 18184,
+          "dispatchCountry": "TR",
+          "destinationPlace": "EU-AUSSENGRENZE",
+          "destinationRegion": "06",
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "LKW"
+          },
+          "containerIndicator": "0",
+          "freight": {
+            "frtAmount": 4.2,
+            "frtInternational": 100,
+            "frtProRating": "P"
+          },
+          "insurance": {
+            "insAmount": 0.17,
+            "insProRating": "P"
+          },
+          "period": "202608",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "3",
+            "meansOfTransport": "01",
+            "motCountry": "TR",
+            "motVehicle": "TRACTOR"
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "ARFEX-0916/26",
+          "invoiceVersion": "33",
+          "invoiceDate": "2026-07-30T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 18184,
+            "netWeight": 14460.8,
+            "invoiceValue": 70645.04,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "GEBZE",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "packageCount": 0,
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "18572602"
+            },
+            "seller": {
+              "addrNo": "18572602"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A0094206624",
+                  "partDescription": "Pneumatischer Arbeitszylinder, linear arbeitend, als Membranzylinder fuer die Bremsanlage von Nutzfahrzeugen, andere als oben genannt.",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "84123100900"
+                  }
+                },
+                "quantity": 1200,
+                "quantityUom": "ST",
+                "netWeight": 5568,
+                "grossWeight": 7001.5844,
+                "price": 20.05,
+                "lineValue": 24060,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR DFDS 0017932367",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 2,
+                "item": {
+                  "partNumber": "A0094202624",
+                  "partDescription": "Druckluftmotor linear arbeitend, pneumatischer Arbeitszylinder als Membranzylinder fuer Nutzfahrzeugbremse. Andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "84123100900"
+                  }
+                },
+                "quantity": 200,
+                "quantityUom": "ST",
+                "netWeight": 938,
+                "grossWeight": 1179.5054,
+                "price": 17.11,
+                "lineValue": 3422,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "O0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "CMR DFDS 0017932367",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 3,
+                "item": {
+                  "partNumber": "A0094202724",
+                  "partDescription": "Druckluftmotor linear arbeitend, pneumatischer Arbeitszylinder als Membranzylinder fuer Bremsen von Nutzfahrzeugen, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "84123100900"
+                  }
+                },
+                "quantity": 200,
+                "quantityUom": "ST",
+                "netWeight": 934,
+                "grossWeight": 1174.4755,
+                "price": 17.11,
+                "lineValue": 3422,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "O0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "CMR DFDS 0017932367",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 4,
+                "item": {
+                  "partNumber": "A0234206318",
+                  "partDescription": "Pneumatischer linear arbeitender Arbeitszylinder als Kombizylinder (RE 14/24) fuer Nutzfahrzeugbremsen. Kein Daempfungssystem; keine Positionsrueckmeldung; nicht fuer medizinische Geraete; andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "84123100900"
+                  }
+                },
+                "quantity": 104,
+                "quantityUom": "ST",
+                "netWeight": 907,
+                "grossWeight": 1140.5239,
+                "price": 52.51,
+                "lineValue": 5461.04,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "O0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "CMR DFDS 0017932367",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 5,
+                "item": {
+                  "partNumber": "A0234206418",
+                  "partDescription": "Pneumatischer Arbeitszylinder, linear arbeitend, als Kombizylinder (linke Ausfuehrung) fuer Nutzfahrzeugbremsen. Andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "84123100900"
+                  }
+                },
+                "quantity": 156,
+                "quantityUom": "ST",
+                "netWeight": 1365,
+                "grossWeight": 1716.4445,
+                "price": 52.51,
+                "lineValue": 8191.56,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR DFDS 0017932367",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 6,
+                "item": {
+                  "partNumber": "A0244202018",
+                  "partDescription": "Pneumatischer Druckluftmotor, linear arbeitend (Arbeitszylinder), als Kombizylinder fuer Bremsen von Nutzfahrzeugen, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "84123100900"
+                  }
+                },
+                "quantity": 120,
+                "quantityUom": "ST",
+                "netWeight": 1065.6,
+                "grossWeight": 1339.9584,
+                "price": 52.18,
+                "lineValue": 6261.6,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR DFDS 0017932367",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 7,
+                "item": {
+                  "partNumber": "A3754202518",
+                  "partDescription": "Druckluftmotor linear arbeitend (pneumatischer Arbeitszylinder) als Kombizylinder (rechts, 16/24) fuer Bremsen von Nutzfahrzeugen, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "84123100900"
+                  }
+                },
+                "quantity": 12,
+                "quantityUom": "ST",
+                "netWeight": 107.04,
+                "grossWeight": 134.5994,
+                "price": 48.88,
+                "lineValue": 586.56,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "O0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "CMR DFDS 0017932367",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 8,
+                "item": {
+                  "partNumber": "A3754202418",
+                  "partDescription": "Pneumatischer Druckluftmotor, linear arbeitend „Arbeitszylinder“, als Kombizylinder fuer Bremsen von Nutzfahrzeugen, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "84123100900"
+                  }
+                },
+                "quantity": 12,
+                "quantityUom": "ST",
+                "netWeight": 107.04,
+                "grossWeight": 134.5994,
+                "price": 48.88,
+                "lineValue": 586.56,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR DFDS 0017932367",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 9,
+                "item": {
+                  "partNumber": "A0244202518",
+                  "partDescription": "Pneumatischer Arbeitszylinder, linear arbeitend, als Kombizylinder rechts (16/24) fuer Nutzfahrzeugbremse (Betriebs- und Feststellbremse). Andere als oben genannt.",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "84123100900"
+                  }
+                },
+                "quantity": 80,
+                "quantityUom": "ST",
+                "netWeight": 946,
+                "grossWeight": 1189.5652,
+                "price": 52.07,
+                "lineValue": 4165.6,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "O0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "CMR DFDS 0017932367",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 10,
+                "item": {
+                  "partNumber": "A0244202418",
+                  "partDescription": "Teile von Bremsen als Kombizylinder (links, 16/24) fuer Nutzfahrzeuge. Nicht fuer Scheibenbremsen; nicht fuer industrielle Montage bestimmter Kraftfahrzeuge der Unterposition 87083010, andere",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87083099000"
+                  }
+                },
+                "quantity": 160,
+                "quantityUom": "ST",
+                "netWeight": 1417.6,
+                "grossWeight": 1782.5873,
+                "price": 52.07,
+                "lineValue": 8331.2,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "documents": {
+                  "document": [
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "CMR DFDS 0017932367",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 11,
+                "item": {
+                  "partNumber": "A0244202718",
+                  "partDescription": "Pneumatischer Arbeitszylinder, linear arbeitend, als Kombizylinder fuer Nutzfahrzeugbremsanlagen (RE/24/24), andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "84123100900"
+                  }
+                },
+                "quantity": 12,
+                "quantityUom": "ST",
+                "netWeight": 118.2,
+                "grossWeight": 148.6328,
+                "price": 57.73,
+                "lineValue": 692.76,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR DFDS 0017932367",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 12,
+                "item": {
+                  "partNumber": "A0244202618",
+                  "partDescription": "Druckluftmotor linear arbeitend, pneumatischer Arbeitszylinder als Kombizylinder links 24/24 fuer Bremsen von Nutzfahrzeugen, andere",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "84123100900"
+                  }
+                },
+                "quantity": 12,
+                "quantityUom": "ST",
+                "netWeight": 118.32,
+                "grossWeight": 148.7837,
+                "price": 57.73,
+                "lineValue": 692.76,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "O0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "CMR DFDS 0017932367",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 13,
+                "item": {
+                  "partNumber": "A0244203318",
+                  "partDescription": "Druckluftmotor linear arbeitend, pneumatischer Arbeitszylinder als Kombizylinder fuer Bremsen von Nutzfahrzeugen (Betriebs- und Federspeicherbremse), andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "84123100900"
+                  }
+                },
+                "quantity": 20,
+                "quantityUom": "ST",
+                "netWeight": 215.6,
+                "grossWeight": 271.1102,
+                "price": 59.23,
+                "lineValue": 1184.6,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "O0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "CMR DFDS 0017932367",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 14,
+                "item": {
+                  "partNumber": "A0244203218",
+                  "partDescription": "Pneumatischer Arbeitszylinder, linear arbeitend, als Kombizylinder (24/24) fuer Bremsen von Nutzfahrzeugen (Dienst- und Parkbremse). Kein einfacher Zylinder oder mit Positionsrueckmeldung; andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "84123100900"
+                  }
+                },
+                "quantity": 20,
+                "quantityUom": "ST",
+                "netWeight": 212,
+                "grossWeight": 266.5833,
+                "price": 59.23,
+                "lineValue": 1184.6,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR DFDS 0017932367",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 15,
+                "item": {
+                  "partNumber": "A0244203518",
+                  "partDescription": "Druckluftmotor linear arbeitend, pneumatischer Arbeitszylinder als Kombizylinder fuer Bremsen von Nutzfahrzeugen (Betriebs- und Federspeicherbremse), andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "84123100900"
+                  }
+                },
+                "quantity": 20,
+                "quantityUom": "ST",
+                "netWeight": 212.2,
+                "grossWeight": 266.8348,
+                "price": 59.23,
+                "lineValue": 1184.6,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR DFDS 0017932367",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "O0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 16,
+                "item": {
+                  "partNumber": "A0244203418",
+                  "partDescription": "Pneumatischer Arbeitszylinder, linear arbeitend, als Kombizylinder (24/24) fuer Bremsen von Nutzfahrzeugen (Dienst- und Parkbremse). Kein einfacher Zylinder oder mit Positionsrueckmeldung; andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "84123100900"
+                  }
+                },
+                "quantity": 10,
+                "quantityUom": "ST",
+                "netWeight": 107.5,
+                "grossWeight": 135.1779,
+                "price": 59.23,
+                "lineValue": 592.3,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "O0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "CMR DFDS 0017932367",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              },
+              {
+                "lineNumber": 17,
+                "item": {
+                  "partNumber": "A0244205118",
+                  "partDescription": "Pneumatischer linear arbeitender Arbeitszylinder als Kombizylinder rechts 30/30 fuer Bremsen von Nutzfahrzeugen (Membran- und Federspeicherzylinder kombiniert). Andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "84123100900"
+                  }
+                },
+                "quantity": 10,
+                "quantityUom": "ST",
+                "netWeight": 121.7,
+                "grossWeight": 153.0339,
+                "price": 62.53,
+                "lineValue": 625.3,
+                "countryOfOrigin": "TR",
+                "prefCountryOfOrigin": "TR",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "400",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "O0551761",
+                      "docDate": "2026-07-31T00:00:00.000Z",
+                      "docType": "N018",
+                      "docCategory": "6",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docNo": "CMR DFDS 0017932367",
+                      "docDate": "2026-07-30T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
