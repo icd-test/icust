@@ -1,0 +1,2409 @@
+{
+  "importShipmentMessage": {
+    "messageDetail": {
+      "actionCode": {
+        "code": "DI"
+      },
+      "messageId": "26RS025160C4Q937J6",
+      "partyId": "P_26RS025160C4Q937J6",
+      "sequenceNum": 1,
+      "transactionId": "26RS025160C4Q937J6_TID"
+    },
+    "metadata": {
+      "connectionId": "MICWebService",
+      "dateTime": "2026-12-21T13:24:17.921Z",
+      "partnerId": "COMMON"
+    },
+    "importShipment": {
+      "shipment": {
+        "company": "T1",
+        "plant": "60",
+        "shipmentId": "26RS025160C4Q937J6",
+        "shipmentHead": {
+          "shipmentType": "E",
+          "customsDate": "2026-11-18T00:00:00.000Z",
+          "grossWeight": 2830.96,
+          "dispatchCountry": "XS",
+          "destinationPlace": "EU-AUSSENGRENZE",
+          "destinationRegion": "07",
+          "motInland": {
+            "motMode": "3",
+            "motVehicle": "LKW"
+          },
+          "containerIndicator": "0",
+          "freight": {
+            "frtAmount": 4.2,
+            "frtInternational": 100,
+            "frtProRating": "P"
+          },
+          "insurance": {
+            "insAmount": 0.17,
+            "insProRating": "P"
+          },
+          "period": "202611",
+          "countryDestination": "DE",
+          "motBorder": {
+            "motMode": "3",
+            "meansOfTransport": "01",
+            "motCountry": "QU",
+            "motVehicle": "SU238AI"
+          }
+        }
+      },
+      "invoice": [
+        {
+          "invoiceNumber": "73035",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 60.2176,
+            "netWeight": 14.8,
+            "invoiceValue": 772,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9645000908",
+                  "partDescription": "Kuehmittelleitung als Zusammenbau fuer Kuehler und Waermetauscher im Fahrgestell von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 200,
+                "quantityUom": "ST",
+                "netWeight": 14.8,
+                "grossWeight": 60.2176,
+                "price": 3.86,
+                "lineValue": 772,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086520",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73034",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 112.2977,
+            "netWeight": 27.6,
+            "invoiceValue": 1372,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615001047",
+                  "partDescription": "ZUSAMMENBAU EINER KUEHLMITTELLEITUNG FUER KUEHLER UND WAERMETAUSCHER VON NUTZFAHRZEUGEN. NICHT AUS GESENKGESCHMIEDETEM STAHL",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 40,
+                "quantityUom": "ST",
+                "netWeight": 27.6,
+                "grossWeight": 112.2977,
+                "price": 34.3,
+                "lineValue": 1372,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086525",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73033",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 183.0941,
+            "netWeight": 45,
+            "invoiceValue": 2043.3,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9605001547",
+                  "partDescription": "ZUSAMMENBAU EINER KUEHLMITTELLEITUNG FUER KUEHLER UND WAERMETAUSCHER VON NUTZFAHRZEUGEN. NICHT AUS GESENKGESCHMIEDETEM STAHL",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 50,
+                "quantityUom": "ST",
+                "netWeight": 45,
+                "grossWeight": 183.0941,
+                "price": 40.87,
+                "lineValue": 2043.3,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086521",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73032",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 171.5388,
+            "netWeight": 42.16,
+            "invoiceValue": 1190.4,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615009008",
+                  "partDescription": "Kuehmittelleitung als Zusammenbau fuer Kuehler und Waermetauscher im Fahrgestell von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 40,
+                "quantityUom": "ST",
+                "netWeight": 42.16,
+                "grossWeight": 171.5388,
+                "price": 29.76,
+                "lineValue": 1190.4,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086522",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73031",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 120.1097,
+            "netWeight": 29.52,
+            "invoiceValue": 610,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615000547",
+                  "partDescription": "Leitung zum Transport von Kuehmittel fuer Kuehler- und Waermetauscher-Zusammenbauten von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 40,
+                "quantityUom": "ST",
+                "netWeight": 29.52,
+                "grossWeight": 120.1097,
+                "price": 15.25,
+                "lineValue": 610,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086532",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73030",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 165.395,
+            "netWeight": 40.65,
+            "invoiceValue": 1794.4,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615008208",
+                  "partDescription": "Kuehmittelleitung als Zusammenbau fuer Kuehler und Waermetauscher im Fahrgestell von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 80,
+                "quantityUom": "ST",
+                "netWeight": 40.65,
+                "grossWeight": 165.395,
+                "price": 22.43,
+                "lineValue": 1794.4,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086524",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73029",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 183.0941,
+            "netWeight": 45,
+            "invoiceValue": 1111.05,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9645008689",
+                  "partDescription": "Leitung zum Transport von Kuehmittel fuer Kuehler- und Waermetauscher-Zusammenbauten von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 45,
+                "quantityUom": "ST",
+                "netWeight": 45,
+                "grossWeight": 183.0941,
+                "price": 24.69,
+                "lineValue": 1111.05,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086526",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73028",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 120.8014,
+            "netWeight": 29.69,
+            "invoiceValue": 1318.2,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615008008",
+                  "partDescription": "Kuehmittelleitung als Zusammenbau fuer Kuehler und Waermetauscher im Fahrgestell von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 60,
+                "quantityUom": "ST",
+                "netWeight": 29.69,
+                "grossWeight": 120.8014,
+                "price": 21.97,
+                "lineValue": 1318.2,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086523",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73027",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 96.0227,
+            "netWeight": 23.6,
+            "invoiceValue": 1289.68,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615000947",
+                  "partDescription": "ZUSAMMENBAU EINER KUEHLMITTELLEITUNG FUER KUEHLER UND WAERMETAUSCHER VON NUTZFAHRZEUGEN. NICHT AUS GESENKGESCHMIEDETEM STAHL",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 40,
+                "quantityUom": "ST",
+                "netWeight": 23.6,
+                "grossWeight": 96.0227,
+                "price": 32.24,
+                "lineValue": 1289.68,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086545",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73026",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 425.1851,
+            "netWeight": 104.5,
+            "invoiceValue": 2482,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9645001005",
+                  "partDescription": "Kuehmittelleitung als Zusammenbau fuer Kuehler und Waermetauscher im Fahrgestell von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 100,
+                "quantityUom": "ST",
+                "netWeight": 104.5,
+                "grossWeight": 425.1851,
+                "price": 24.82,
+                "lineValue": 2482,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086554",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73025",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 500.3758,
+            "netWeight": 122.98,
+            "invoiceValue": 3696.84,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615005908",
+                  "partDescription": "Kuehmittelleitung als Zusammenbau fuer Kuehler und Waermetauscher im Fahrgestell von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 126,
+                "quantityUom": "ST",
+                "netWeight": 122.98,
+                "grossWeight": 500.3758,
+                "price": 29.34,
+                "lineValue": 3696.84,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086555",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73024",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 439.4258,
+            "netWeight": 108,
+            "invoiceValue": 3055.32,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615008708",
+                  "partDescription": "Kuehmittelleitung als Zusammenbau fuer Kuehler und Waermetauscher im Fahrgestell von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 108,
+                "quantityUom": "ST",
+                "netWeight": 108,
+                "grossWeight": 439.4258,
+                "price": 28.29,
+                "lineValue": 3055.32,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086556",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73023",
+          "invoiceVersion": "15",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 27.0978,
+            "netWeight": 6.66,
+            "invoiceValue": 336.6,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9645001008",
+                  "partDescription": "Kuehmittelleitung als Zusammenbau fuer Kuehler und Waermetauscher im Fahrgestell von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 90,
+                "quantityUom": "ST",
+                "netWeight": 6.66,
+                "grossWeight": 27.0978,
+                "price": 3.74,
+                "lineValue": 336.6,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086528",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73022",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 10.1719,
+            "netWeight": 2.5,
+            "invoiceValue": 144.96,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615006908",
+                  "partDescription": "Kuehmittelleitung als Zusammenbau fuer Kuehler und Waermetauscher im Fahrgestell von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 48,
+                "quantityUom": "ST",
+                "netWeight": 2.5,
+                "grossWeight": 10.1719,
+                "price": 3.02,
+                "lineValue": 144.96,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086529",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73021",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 41.9896,
+            "netWeight": 10.32,
+            "invoiceValue": 441.6,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9645009672",
+                  "partDescription": "Leitung zum Transport von Kuehmittel fuer Kuehler- und Waermetauscher-Zusammenbauten von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 60,
+                "quantityUom": "ST",
+                "netWeight": 10.32,
+                "grossWeight": 41.9896,
+                "price": 7.36,
+                "lineValue": 441.6,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086530",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73020",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 54.9282,
+            "netWeight": 13.5,
+            "invoiceValue": 753.75,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9645009572",
+                  "partDescription": "Leitung zum Transport von Kuehmittel fuer Kuehler- und Waermetauscher-Zusammenbauten von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 75,
+                "quantityUom": "ST",
+                "netWeight": 13.5,
+                "grossWeight": 54.9282,
+                "price": 10.05,
+                "lineValue": 753.75,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086531",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73019",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 11.4332,
+            "netWeight": 2.81,
+            "invoiceValue": 99.36,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9645004572",
+                  "partDescription": "Leitung zum Transport von Kuehmittel fuer Kuehler- und Waermetauscher-Zusammenbauten von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 36,
+                "quantityUom": "ST",
+                "netWeight": 2.81,
+                "grossWeight": 11.4332,
+                "price": 2.76,
+                "lineValue": 99.36,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086534",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73018",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 3.3771,
+            "netWeight": 0.83,
+            "invoiceValue": 73.88,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9655002491",
+                  "partDescription": "ZUSAMMENBAU EINER KUEHLMITTELLEITUNG FUER KUEHLSYSTEM VON NUTZFAHRZEUG, NICHT AUS GESENKGESCHMIEDETEM STAHL, ANDERWEIT WEDER GENANNT NOCH INBEGRIFFEN",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 13,
+                "quantityUom": "ST",
+                "netWeight": 0.83,
+                "grossWeight": 3.3771,
+                "price": 5.68,
+                "lineValue": 73.88,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086542",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73017",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 2.4413,
+            "netWeight": 0.6,
+            "invoiceValue": 113.19,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615001147",
+                  "partDescription": "ZUSAMMENBAU EINER KUEHLMITTELLEITUNG FUER KUEHLER UND WAERMETAUSCHER VON NUTZFAHRZEUGEN. NICHT AUS GESENKGESCHMIEDETEM STAHL",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 30,
+                "quantityUom": "ST",
+                "netWeight": 0.6,
+                "grossWeight": 2.4413,
+                "price": 3.77,
+                "lineValue": 113.19,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086538",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73016",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 20.3438,
+            "netWeight": 5,
+            "invoiceValue": 113.26,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9655004591",
+                  "partDescription": "ZUSAMMENBAU EINER KUEHLMITTELLEITUNG FUER KUEHLSYSTEM VON NUTZFAHRZEUG, NICHT AUS GESENKGESCHMIEDETEM STAHL, ANDERWEIT WEDER GENANNT NOCH INBEGRIFFEN",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 9,
+                "quantityUom": "ST",
+                "netWeight": 5,
+                "grossWeight": 20.3438,
+                "price": 12.58,
+                "lineValue": 113.26,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086541",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73015",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 6.2252,
+            "netWeight": 1.53,
+            "invoiceValue": 62.25,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615006547",
+                  "partDescription": "LEITUNG FUER KUEHLLMITTEL FUER KUEHLER/WAERMETAUSCHER VON NUTZFAHRZEUGEN. NICHT AUS GESENKGESCHMIEDETEM STAHL, ANDERWEIT WEDER GENANNT NOCH INBEGRIFFEN.",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 15,
+                "quantityUom": "ST",
+                "netWeight": 1.53,
+                "grossWeight": 6.2252,
+                "price": 4.15,
+                "lineValue": 62.25,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086544",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73014",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 3.5398,
+            "netWeight": 0.87,
+            "invoiceValue": 39.28,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615006647",
+                  "partDescription": "LEITUNG FUER KUEHLLMITTEL FUER KUEHLER/WAERMETAUSCHER VON NUTZFAHRZEUGEN. NICHT AUS GESENKGESCHMIEDETEM STAHL, ANDERWEIT WEDER GENANNT NOCH INBEGRIFFEN.",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 8,
+                "quantityUom": "ST",
+                "netWeight": 0.87,
+                "grossWeight": 3.5398,
+                "price": 4.91,
+                "lineValue": 39.28,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086543",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73013",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 5.4928,
+            "netWeight": 1.35,
+            "invoiceValue": 185.6,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9635000547",
+                  "partDescription": "ZUSAMMENBAU EINER KUEHLMITTELLEITUNG FUER KUEHLER UND WAERMETAUSCHER VON NUTZFAHRZEUGEN. NICHT AUS GESENKGESCHMIEDETEM STAHL",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 80,
+                "quantityUom": "ST",
+                "netWeight": 1.35,
+                "grossWeight": 5.4928,
+                "price": 2.32,
+                "lineValue": 185.6,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086540",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73012",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 11.718,
+            "netWeight": 2.88,
+            "invoiceValue": 278.4,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9635000447",
+                  "partDescription": "ZUSAMMENBAU EINER KUEHLMITTELLEITUNG FUER KUEHLER UND WAERMETAUSCHER VON NUTZFAHRZEUGEN. NICHT AUS GESENKGESCHMIEDETEM STAHL",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 80,
+                "quantityUom": "ST",
+                "netWeight": 2.88,
+                "grossWeight": 11.718,
+                "price": 3.48,
+                "lineValue": 278.4,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086539",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73011",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 14.2,
+            "netWeight": 3.49,
+            "invoiceValue": 379.8,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9635008708",
+                  "partDescription": "Kuehmittelleitung als Zusammenbau fuer Kuehler und Waermetauscher im Fahrgestell von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 60,
+                "quantityUom": "ST",
+                "netWeight": 3.49,
+                "grossWeight": 14.2,
+                "price": 6.33,
+                "lineValue": 379.8,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086537",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73010",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 14.1593,
+            "netWeight": 3.48,
+            "invoiceValue": 187.2,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9615007008",
+                  "partDescription": "Kuehmittelleitung als Zusammenbau fuer Kuehler und Waermetauscher im Fahrgestell von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 60,
+                "quantityUom": "ST",
+                "netWeight": 3.48,
+                "grossWeight": 14.1593,
+                "price": 3.12,
+                "lineValue": 187.2,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086536",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73009",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 11.067,
+            "netWeight": 2.72,
+            "invoiceValue": 286.4,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9635008908",
+                  "partDescription": "Kuehmittelleitung als Zusammenbau fuer Kuehler und Waermetauscher im Fahrgestell von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 80,
+                "quantityUom": "ST",
+                "netWeight": 2.72,
+                "grossWeight": 11.067,
+                "price": 3.58,
+                "lineValue": 286.4,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086535",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "invoiceNumber": "73008",
+          "invoiceVersion": "14",
+          "invoiceDate": "2026-11-14T00:00:00.000Z",
+          "invoiceHead": {
+            "invoiceType": "I",
+            "grossWeight": 15.2172,
+            "netWeight": 3.74,
+            "invoiceValue": 132.96,
+            "invoiceCurrency": "EUR",
+            "deliveryTerms": {
+              "code": "FCA",
+              "desc": "SUBOTICA",
+              "calculationOfFreightCosts": "+NEU",
+              "code2": "1"
+            },
+            "buyer": "24770905335365K",
+            "exchangeRate": 1,
+            "supplier": {
+              "addrNo": "15204183"
+            },
+            "seller": {
+              "addrNo": "15204183"
+            }
+          },
+          "invoiceLines": {
+            "line": [
+              {
+                "lineNumber": 1,
+                "item": {
+                  "partNumber": "A9645004672",
+                  "partDescription": "Leitung zum Transport von Kuehmittel fuer Kuehler- und Waermetauscher-Zusammenbauten von Nutzfahrzeugen. Nicht aus gesenkgeschmiedetem Stahl, andere als oben genannt",
+                  "productCategory": "2",
+                  "usageType": "S",
+                  "tariffCode": {
+                    "hsCode": "87089997900"
+                  }
+                },
+                "quantity": 48,
+                "quantityUom": "ST",
+                "netWeight": 3.74,
+                "grossWeight": 15.2172,
+                "price": 2.77,
+                "lineValue": 132.96,
+                "countryOfOrigin": "XS",
+                "prefCountryOfOrigin": "XS",
+                "customsProcedure": "FV",
+                "statisticalCode": "4000",
+                "transactionType": "11",
+                "prefRequestCode": "300",
+                "deliveryNote": "10086533",
+                "documents": {
+                  "document": [
+                    {
+                      "docNo": "CMR",
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "7HHF",
+                      "docCategory": "4",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docDate": "2026-11-14T00:00:00.000Z",
+                      "docType": "N864",
+                      "docCategory": "3",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y160",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    },
+                    {
+                      "docType": "Y792",
+                      "docValidFrom": "2024-05-16T00:00:00.000Z",
+                      "docCategory": "5",
+                      "docAvailableFlag": "true"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}
